@@ -1,0 +1,231 @@
+# Intent
+This page is intended to help provide a guide to users and, primarily, developers navigate and interpret the content found in our repository. It is also intended to provide the resources to locate more information should someone wish to look up more.
+
+# Wiki page naming protocol
+> Wiki pages shall start with a ##_ prefix. 
+
+The first digit represents the sprint number (i.e. like a chapter in a book):
+- 0x Global project documents
+- 1x Sprint 1 documents
+- 2x Sprint 2 documents
+- 3x Sprint 3 documents
+- 4x Sprint 4 documents
+- 5x Sprint 5 documents
+- 6x Sprint 6 documents
+
+The second digit represents a subdocument for that sprint (i.e. like a subsection of a chapter).
+
+## External Tools
+
+### ZenHub
+> [ZenHub Master Page](https://app.zenhub.com/workspaces/sep-team-5-5c539449d9d1826f38fa10a3/boards?repos=166101917)
+
+ZenHub is a free for public use service integrated directly into GitHub. By simply extending from GitHub, this service has up-to-date and accurate information to use in our burndown charts, velocity tracking, and release reports. It also helps us organize our tasks and project by being able to break down more complex tasks into epics and by establishing dependencies and roadblocks. Our scrum meetings are also heightened by being able to use the ZenHub lanes to track the status of our tasks.
+
+### CodeCov
+> [CodeCov Reports Master Page](https://codecov.io/gh/dummyorg/dummyproj)
+
+CodeCov is a free for public use hosted service that promotes proper code coverage throughout a project. It receives code coverage reports from each Travis CI build to the project and stores the data and visual representations of the data throughout time. It also will update the build to fail if less than our required coverage is met, ensuring that our testing requirements are met without developers having to run and update the coverage folders to check.
+
+### Travis CI
+> [Travis CI Master Page](https://travis-ci.org/dummyorg/dummyproj)
+
+Travis CI is a free for public use hosted continuous integration service used to build and test projects hosted at GitHub. It automatically detects when pull requests are made in our repository and then build and tests the project's frontend and backend on that branch. If the build or tests fail, it prohibits the merge from being made, which allows for developers to have instant feedback about the integrity of their pull request while protecting master from breaking code. On successes, it updates the code coverage on CodeCov automatically, allowing for, again, instant and easy tracking of the code coverage throughout the project.
+
+## Contacts and Roles
+
+If you have inquiries or need assistance with the following parts of this project, be sure to contact the following people for the appropriate areas of your concerns. They will do their best to either assist with your inquiry or direct you to another person who can. (All members of the team will be responsible for being knowledgable in all of these areas, but the listed members will be the main point of contact, with the supports being the designated backup specialists.)
+
+- Product Owner - [first last](https://github.com/githubid) 
+- Scrum Master - 
+- Product Direction and Ownership, Acceptance Testing, Test User Involvement - 
+- Team Management and Involvement - 
+- Electron Application Deployment, Development, and Execution - 
+- Database Design and Management - 
+- Database Seeding - 
+- Docker Deployment and Management - 
+- GUI and Application Design - 
+- Backend Design and Development - 
+
+## Coding Style Guide
+
+This section describes the coding style to be used for our project.
+
+* No end of line white space
+* Indentation is only done with tab characters
+* Any public values (variables, functions, etc) should be in Pascal Case / upper camel case (i.e. FooBar)
+* Any internal values (variables, functions, etc) should be in Dromedary case / lower camel case (i.e. fooBar)
+* Any private or protected values (variables, functions, etc) should be in Dromedary case / lower camel case but preceded by an underscore (i.e. _fooBar)
+* Names of values (variables, functions, etc) will not be just of single letters (or any other small denomination of letters or symbols). All names will be descriptive and meaningful.
+* While naming values (variables, functions, etc), acronyms will be spelled out in all caps for readability.
+* No more than 3 blank lines in a row.
+* No more than 3 blank lines at the end of the file
+* ....
+
+
+## Response Time Guide
+
+For our response time guidelines, we will utilize the
+
+However, we acknowledge that currently our application is not the most efficient, ...
+
+## Issue Creation
+Issues will be written in the [typical user story format](https://www.mountaingoatsoftware.com/agile/user-stories), which is 'As a [type of user], I want/would like [some kind of goal], so that [some reason]. This is mandated by the use of a GitHub issue template, with the addition of an 'additional information' category for either reference material or additional information that could not easily be captured into the user story itself.
+
+<< other issue creation guildelines>>>
+
+## Issues Labels
+
+Issues will be used to implement an Agile Project Management system within GitHub: 
+
+[Zenhub - Agile Project Management user guide](https://www.zenhub.com/book/github-project-management)
+
+All issues need to have one label from the T[1-3]-* label set, and one label from the S[1-4]-* label set. All non-bug related issues should also be associated with an Epic, or greater feature set.
+
+
+|  Label Name     |   Label Color       | Label Description |
+|-----------------|---------------------|-------------------|
+|T1-Defect	  | #ffd500    | This label is for bugs found in the current development or production code |
+|T2-Enhancement	  | #ffe4e9    | This label is for features or add-ons that will improve the performance of the application, but are not a part of the core functionalities outlined by the tasks |
+|T3-Task	  | #0000FF    | This label is for a core functionality to implement |
+|S1-Urgent	  | #FF0000    |  This label is for tasks that must be completed ASAP (within 24 hours) and require multiple team members' attention to complete and/or roadblocks the entire project |
+|S2-High    	  | #FAA937    | This label is for tasks that are crucial roadblocks to the progression of the project |
+|S3-Medium	  | #FFFCB5    | This label is for tasks that may block features, but the project can still function without it being completed for a while |
+|S4-Low	          | #00FF00    | This label is for a task that either doesn't block tasks or that blocks tasks that are non-crucial and do not needed to be completed soon |
+|C1-GUI           | #aaaaaa    | This label is to identify the task as primarily GUI related |
+|C2-Testing       | #bbbbbb    | This label is to identify the task as primarily testing related |
+|C3-Feature              | #cccccc           | This label is to identify the task are relating to a primary feature |
+|C4-Administrivia              | #dddddd           | This label is to identify a task as non-coding related, but still required for the overall management of the project as a whole |
+
+## Issue Completion
+When a developer says they have finished their feature, they will ...
+
+## Acceptance Testing Feedback Conflict Resolution
+During acceptance testing ...
+
+## Point Assignment and Team Capacity
+We used a simplified initial capacity generation ...
+
+## Procedure for Incomplete Tasks
+At the end of the first week of a sprint, if our completed story points are ...
+
+## ZenHub Lanes 
+
+In order to organize our stories and manage our progress, we use several different lanes within Zenhub.
+
+### Icebox
+This lane contains ..
+
+A task will move forward from the icebox once the team has decided that ...
+
+### Backlog / To Do
+This lane contains all tasks for ...
+
+A task will move forward from the backlog lane once ...
+
+### In Progress / Doing
+This lane contains all tasks that ...
+
+A task will move forward from the in progress lane once ...
+
+### Review / QA
+This lane contains all tasks that are ...
+
+A task will move back to in progress/doing if ...
+
+A task will move forward to done / accepted if ...
+
+### Done / Accepted
+This lane contains all tasks that are currently ...
+
+A task will move back to in progress/doing if ...
+
+A task will move forward to closed if ...
+
+### Closed
+This lane contains all tasks that ....
+
+## Test Plan
+
+We will be using a "test driven development during feature development" protocol using ...
+
+The following requirements will also be enforced for testing:
+- XXX code coverage at all times
+- XXX of written tests must pass at all times
+- XXX of features must pass acceptance testing by the product owner
+
+A more in-depth overview of the test plan is found here...
+
+## Task Acceptance Plans / Parallelization 
+
+<< a few paragraphs >>
+
+## Installation
+
+The team will do their best to keep this section of the wiki up-to-date. If you still encounter issues, contact the team per the above roles and contact information.
+
+### Before You Get Started
+
+To install a local copy of the repository and ensure you can get the latest updates with ease, be sure to clone the project if you want to run any of the code manually.
+
+```bash
+# copy repository using git clone
+git clone https://github.com/dummyorg/dummyproj.git
+cd dummyproj
+
+```
+
+### Getting Started (End users)
+
+This project is created using ..
+
+
+### Getting Started (Developers)
+
+This project is created using a variety of frameworks and tools as ...
+
+### Front End Installation / Execution
+
+```bash
+# From the applications main directory (dummyproj/)
+# Navigate to the frontend folder
+
+```
+
+### Front End Exporting
+
+```bash
+# From the application's frontend directory (dummyproj/frontend)
+
+# Option 1: (Native OS only unless additional packages installed)
+# essentially `yarn compile` & create build with electron-builder for your native OS
+
+```
+
+To then run this application, either ...
+
+### Back End Installation / Execution
+
+```bash
+# From the applications main directory (dummyproj/)
+
+```
+
+### Back End Exporting (Docker)
+
+```bash
+```
+
+
+
+### Database Installation
+
+### Server Deployment Instructions
+
+## Useful background materials
+
+* https://learnui.design/tools/data-color-picker.html#divergent
+* https://help.github.com/articles/manually-creating-a-single-issue-template-for-your-repository/
+* https://github.com/stevemao/github-issue-templates
+* https://help.github.com/categories/managing-your-work-on-github/
+* https://help.github.com/articles/closing-issues-using-keywords/
