@@ -10,6 +10,7 @@
 - Team Tasks:
     - Python Django and PostgreSQL Tutorials
     - Look at similar products available on campus and outside, see what values our product can bring
+    - Elias will contact the customers to clarify some of the questions above
 - When is our next meeting?
     - 2021-02-04
 
