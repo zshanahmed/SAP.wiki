@@ -27,7 +27,7 @@ The project is going to be developed using Django framework and deployed on Micr
 * The product would keep track of their interest in the program and would enable the administrator to send emails to only the active members
 * The product would be more accessible to Non-IT administrators and they would be able to just focus on their organizational responsibilities 
 
-4. **Leveraging** * 
+4. **Leveraging** 
 
 Currently, there is no system comparable to ours as they are using an Excel Spreadsheet currently to record the data of allies. So our product will facilitate managing such a huge amount of data and keep track of current active allies.
 
