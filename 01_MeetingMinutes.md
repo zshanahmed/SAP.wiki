@@ -10,7 +10,7 @@
     - Elias, Nam: Product Vision slides
     - Santhosh, Zeeshan, Nam, Elias, and Asad: 00_ProjectOverview Wiki
 - To-Do by Next Scrum Meeting
-   
+    - Set up ZenHub
 - Team Tasks:
     - Python Django and PostgreSQL Tutorials
     - Talk to the IT department about the possibility of MyUI Integration
