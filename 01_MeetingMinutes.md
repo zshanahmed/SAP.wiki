@@ -1,13 +1,16 @@
 # 2021-02-02 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
-- Agenda (prepared by Minnie)
-    - Discuss details of the project
+- Agenda:
+    - Discuss big picture of the product: important features and functions
     - Prepare a rough sketch of Web App
     - Work on Presentation
+    - Work on 00_ProjectOverview Wiki page
 - Work Completed
     - Zeeshan: created rough sketches of different pages in our web app.
+    - Elias, Nam: Product Vision slides
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: 00_ProjectOverview Wiki
 - To-Do by Next Scrum Meeting
-- Team Tasks?:
+- Team Tasks:
     - Python Django and PostgreSQL Tutorials
     - Talk to the IT department about the possibility of MyUI Integration
 - When is our next meeting?
