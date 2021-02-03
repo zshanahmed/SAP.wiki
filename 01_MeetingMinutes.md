@@ -7,6 +7,7 @@
 - To-Do by Next Scrum Meeting
     - Makes official changes to our product vision, addressing challenges made by Professor Hans Johnson
     - Discuss how our product is better in term of value it bring, why cloud-based solution, why it is better than Excel + UIowa event calendar, what is special about the database 
+    - Finalize the presentation and decide who will present which
 - Team Tasks:
     - Python Django and PostgreSQL Tutorials
     - Look at similar products available on campus and outside, see what values our product can bring
