@@ -1,3 +1,18 @@
+# 2021-02-03 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discuss challenges made by Professor Hans Johnson during our product vision review
+- Work Completed
+
+- To-Do by Next Scrum Meeting
+    - Makes official changes to our product vision, addressing challenges made by Professor Hans Johnson
+    - Discuss how our product is better in term of value it bring, why cloud-based solution, why it is better than Excel + UIowa event calendar, what is special about the database 
+- Team Tasks:
+    - Python Django and PostgreSQL Tutorials
+    - Look at similar products available on campus and outside, see what values our product can bring
+- When is our next meeting?
+    - 2021-02-04
+
 # 2021-02-02 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
@@ -8,7 +23,7 @@
 - Work Completed
     - Zeeshan: created rough sketches of different pages in our web app.
     - Elias, Nam: Product Vision slides
-    - Santhosh, Zeeshan, Nam, Elias, and Asad: 00_ProjectOverview Wiki
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: worked on 00_ProjectOverview Wiki page
 - To-Do by Next Scrum Meeting
     - Set up ZenHub
     - Start working on user stories
