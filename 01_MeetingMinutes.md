@@ -1,3 +1,19 @@
+# 2021-02-02 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda (prepared by Minnie)
+    - Discuss details of the project
+    - Prepare a rough sketch of Web App
+    - Work on Presentation
+- Work Completed
+    - Zeeshan: created rough sketches of different pages in our web app.
+- To Do by Next Scrum Meeting
+    - Minnie will: prep the demo for modern marvels and print part 2. Also prepare server contents for tomorrow
+- Team Tasks?:
+    - Open Pull Requests?
+        - N/A
+- When is our next meeting?
+    - 2021-02-03
+
 # 2022-05-02 Discord Voice
 ## Participation by: Minnie, Mickey, Daffy, Donald, and Goofy
 - Agenda (prepared by Minnie)
