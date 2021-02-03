@@ -6,11 +6,10 @@
     - Work on Presentation
 - Work Completed
     - Zeeshan: created rough sketches of different pages in our web app.
-- To Do by Next Scrum Meeting
-    - Minnie will: prep the demo for modern marvels and print part 2. Also prepare server contents for tomorrow
+- To-Do by Next Scrum Meeting
 - Team Tasks?:
-    - Open Pull Requests?
-        - N/A
+    - Python Django and PostgreSQL Tutorials
+    - Talk to the IT department about the possibility of MyUI Integration
 - When is our next meeting?
     - 2021-02-03
 
