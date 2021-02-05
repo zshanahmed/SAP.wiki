@@ -1,3 +1,20 @@
+# 2021-02-05 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discuss product backlog
+    - Create templates for issues and user stories
+    - Create point system for user stories
+    - Assign points to user stories
+- Work Completed
+    - Product vision presentation
+- To-Do by Next Scrum Meeting
+    
+- Team Tasks:
+    - Elias: User story template
+    
+- When is our next meeting?
+    - 2021-02-05
+
 # 2021-02-04 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
