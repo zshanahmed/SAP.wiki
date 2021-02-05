@@ -1,3 +1,18 @@
+# 2021-02-04 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discuss challenges made by Professor Hans Johnson during our product vision review
+    - Make some changes to our product vision presentation
+    - Practice presenting the PPT
+- Work Completed
+    - Product vision presentation
+- To-Do by Next Scrum Meeting
+    - Based on feedbacks of Professor Hans Johnson and classmates, we'll discuss about our next steps
+- Team Tasks:
+    
+- When is our next meeting?
+    - 2021-02-05
+
 # 2021-02-03 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
