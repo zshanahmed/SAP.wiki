@@ -1,3 +1,19 @@
+# 2021-02-06 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discuss product backlog
+    - Define epics, assign backlog features to corresponding epics
+- Work Completed
+    - Define epics, assign backlog features to corresponding epics
+    - Add labels to backlog features
+- To-Do by Next Scrum Meeting
+    
+- Team Tasks:
+    - 
+    
+- When is our next meeting?
+    - 2021-02-09
+
 # 2021-02-05 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
