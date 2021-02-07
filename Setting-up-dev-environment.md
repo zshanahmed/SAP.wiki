@@ -3,12 +3,12 @@ The text highlighted in _italics_ are the only things that you need to run to ha
  
  
 
-_git clone https://github.com/UIOWAjohnsonhj/001_SEP2021.git _
+_git clone https://github.com/UIOWAjohnsonhj/001_SEP2021.git_ 
 
  
  
 
-_cd 001_SEP2021/ _
+_cd 001_SEP2021/_
 
  
  
@@ -17,18 +17,18 @@ _cd 001_SEP2021/ _
 
 If you are using python3:  
 
-* _python3 -m venv venv  _
+* _python3 -m venv venv_
 
-* _source venv/bin/activate _
+* _source venv/bin/activate_
 
  
  
 
 If you are using Python2:  
 
-* _python -m venv venv _
+* _python -m venv venv_
 
-* _source venv/bin/activate _
+* _source venv/bin/activate_
 
  
  
@@ -37,7 +37,7 @@ If you are using Python2:
 
 # Install the packages needed for the app (Make sure to add any new python packages that you might install for the project to this requirements file - requirements.txt) 
 
-_pip install -r requirements.txt _
+_pip install -r requirements.txt_
 
  
  
@@ -45,7 +45,7 @@ _pip install -r requirements.txt _
 
 # Run Django migrations - These just create the tables in your database that are already present in the models.py. Have these tables for now. Will be useful to see how django functions and how to test code 
 
-_python manage.py migrate _
+_python manage.py migrate_
 
  
  
@@ -53,11 +53,11 @@ _python manage.py migrate _
 
 # Create Django superuser (follow prompts) 
 
-_python manage.py createsuperuser _
+_python manage.py createsuperuser_
 
 # This command will prompt you for a username, email and password. Let’s all use a common username and password. In that way our test script can just test the login functionality of this common username and password. You don’t have to specify anything for email. 
 
-**(I’ve sent you the username and password on whatsapp) **
+**(I’ve sent you the username and password on whatsapp)**
 
  
  
@@ -65,7 +65,7 @@ _python manage.py createsuperuser _
 
 # Run the dev server 
 
-_python manage.py runserver _
+_python manage.py runserver_
 
  
  
