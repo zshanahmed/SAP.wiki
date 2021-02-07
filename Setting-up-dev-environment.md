@@ -13,7 +13,7 @@ _cd 001_SEP2021/ _
  
  
 
-# To start your virtual environment and get into it (You can learn more about virtual environment here: https://docs.python.org/3/library/venv.html#:~:text=A%20virtual%20environment%20is%20a,part%20of%20your%20operating%20system.) 
+# To start your virtual environment and get into it (You can learn more about virtual environment here: [venv](https://docs.python.org/3/library/venv.html#:~:text=A%20virtual%20environment%20is%20a,part%20of%20your%20operating%20system.)) 
 
 If you are using python3:  
 
