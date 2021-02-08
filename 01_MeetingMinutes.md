@@ -12,6 +12,8 @@
     - (Elias) 
 - To-Do by Next Scrum Meeting
     - Rewrite product backlog, so that it describe big pictures of the SW. Do not include implementation details
+    - Elias: new user story template
+    - Nam: rewrite user stories for Chat/communication and Documentation
 - Team Tasks:
     - Set up environment
 - When is our next meeting?
