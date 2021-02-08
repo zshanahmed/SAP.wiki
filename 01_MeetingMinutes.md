@@ -4,13 +4,16 @@
     - Discuss product backlog
     - Define epics, assign backlog features to corresponding epics
 - Work Completed
-    - Define epics, assign backlog features to corresponding epics
-    - Add labels to backlog features
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: Define epics, assign backlog features to corresponding epics
+    - Define backlog features based on user stories
+    - Assign points to user stories
+    - Assign user stories to epics
+    - Add labels to users stories
+    - (Elias) 
 - To-Do by Next Scrum Meeting
-    
+    - Rewrite product backlog, so that it describe big pictures of the SW. Do not include implementation details
 - Team Tasks:
-    - 
-    
+    - Set up environment
 - When is our next meeting?
     - 2021-02-09
 
