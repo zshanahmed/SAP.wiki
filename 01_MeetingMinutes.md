@@ -1,3 +1,16 @@
+# 2021-02-09 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Review user stories
+    - Assign points to user stories
+    - Push user stories to backlog
+- Work Completed
+- To-Do by Next Scrum Meeting
+    - Discuss test plan
+- Team Tasks:
+- When is our next meeting?
+    - 2021-02-10
+
 # 2021-02-06 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
@@ -5,15 +18,17 @@
     - Define epics, assign backlog features to corresponding epics
 - Work Completed
     - Santhosh, Zeeshan, Nam, Elias, and Asad: Define epics, assign backlog features to corresponding epics
-    - Define backlog features based on user stories
-    - Assign points to user stories
-    - Assign user stories to epics
-    - Add labels to users stories
-    - (Elias) 
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: Define backlog features based on user stories
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: Assign points to user stories
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: Assign user stories to epics
+    - Santhosh, Zeeshan, Nam, Elias, and Asad: Add labels to users stories
+    - Santhosh: Wiki page for environment setup
 - To-Do by Next Scrum Meeting
     - Rewrite product backlog, so that it describe big pictures of the SW. Do not include implementation details
-    - Elias: new user story template
+    - Elias: new user story template, rewrite user stories for Events, Insights, Calendar, Email, Database
     - Nam: rewrite user stories for Chat/communication and Documentation
+    - Zeeshan: rewrite user stories for Dashboard, Login
+    - Santhosh: rewrite user stories for Test
 - Team Tasks:
     - Set up environment
 - When is our next meeting?
