@@ -147,18 +147,22 @@ This lane contains all tasks that ....
 
 ## Test Plan
 
-We will be using a "test driven development during feature development" protocol using ...
+TBB and BDD will be used for our test plan and choose code coverage as much as possible, but preferably we target a 90 percent of code coverage. We define our code coverage as the total number of lines visited by the test codes.
+
+Before we merge any changes to our main branch, they need to pass the tests. For BDD, we expect our customers will review our product and provide us feedbacks regarding whether its behaviors meet their expectation. A feature is "done" when it passes all tests and a minimum of two reviewers have verified code/changes before being merged into the main branch.
+
+After every meeting with customers, tests need to be updated to match their new or modified expectations. 
 
 The following requirements will also be enforced for testing:
-- XXX code coverage at all times
-- XXX of written tests must pass at all times
-- XXX of features must pass acceptance testing by the product owner
+- Preferably 90% code coverage at all times
+- All of written tests must pass at all times
+- All of features must pass acceptance testing by the product owner, at least for MVP.
 
 A more in-depth overview of the test plan is found here...
 
-TDD plan
+TDD plan:
 
-BDD plan
+BDD plan:
  
 ## Task Acceptance Plans / Parallelization 
 
