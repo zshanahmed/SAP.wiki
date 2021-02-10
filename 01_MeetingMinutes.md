@@ -5,8 +5,13 @@
     - Assign points to user stories
     - Push user stories to backlog
 - Work Completed
+    - Rewrite product backlog, so that it describe big pictures of the SW. Do not include implementation details
+    - Elias: new user story template, rewrite user stories for Events, Insights, Calendar, Email, Database
+    - Nam: rewrite user stories for Chat/communication and Documentation
+    - Zeeshan: rewrite user stories for Dashboard, Login
 - To-Do by Next Scrum Meeting
     - Discuss test plan
+    - Obtain feedbacks from Prof
 - Team Tasks:
 - When is our next meeting?
     - 2021-02-10
