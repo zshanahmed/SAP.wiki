@@ -9,12 +9,8 @@
     - Discuss test plan
     - Obtain feedbacks from Prof
 - Team Tasks:
-    - Search and Filter: Figure our how Search feature and Filter feature overlap
-    - Ally Profile: Make edit feature separate from view feature
-    - Change Questionnaire: figure out the best way for users to change forms, dynamically or import from Google Forms?
-    - Email: figure how to configure email server
-    - MAUI integration to get demographics data
-    - Create Wiki page
+    - PPT for test plan
+    - 
 - When is our next meeting?
     - 2021-02-10
 
