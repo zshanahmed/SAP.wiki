@@ -18,6 +18,7 @@
     - Change Questionnaire: figure out the best way for users to change forms, dynamically or import from Google Forms?
     - Email: figure how to configure email server
     - MAUI integration to get demographics data
+    - Create Wiki page
 - When is our next meeting?
     - 2021-02-10
 
