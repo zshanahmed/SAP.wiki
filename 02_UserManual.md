@@ -27,6 +27,8 @@ ZenHub is a free for public use service integrated directly into GitHub. By simp
 
 CodeCov is a free for public use hosted service that promotes proper code coverage throughout a project. It receives code coverage reports from each Travis CI build to the project and stores the data and visual representations of the data throughout time. It also will update the build to fail if less than our required coverage is met, ensuring that our testing requirements are met without developers having to run and update the coverage folders to check.
 
+### sentry
+
 ### Travis CI
 > [Travis CI Master Page](https://travis-ci.org/dummyorg/dummyproj)
 
