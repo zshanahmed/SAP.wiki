@@ -4,15 +4,15 @@
     - Review new user stories
     - Discuss test framework and plan
 - Work Completed
-    
+    - Overview of test plan edited on Wiki
 - To-Do by Next Scrum Meeting
     - Discuss test plan
-    - Obtain feedbacks from Prof
 - Team Tasks:
+    - Detail plan for TDD and BDD
     - PPT for test plan
-    - 
+    - Push PPT to GitHub
 - When is our next meeting?
-    - 2021-02-10
+    - 2021-02-11
 
 # 2021-02-09 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
