@@ -1,11 +1,18 @@
 <!-- Notes on the meeting (essentially a summary of important details of meeting -->
 # Notes
+
 <!-- zoom meetings outside of mentoring time -->
 ## Zoom meetings
+
 ### initial meeting - Elias, Brinda S., Laura K. - 01/28/21
 Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project with Laura and gathered information.
+
 ### 2nd meeting - Elias, Laura K. - 02/01/21
 Main thing here is that Laura showed me what they used for Allies and IBA. IBA and Interns already have a central database. Calendar maybe not so helpful. Got contact info of some different people at ITS who may be able to maintain/ help us set up database.
+
+### Office hours meetup - Elias, Laura K. - 02/04/21
+Talked more about the product and what it would be used for. Turns out, IBA plans on using this partly as a way to recruit people for internships. If we could make a good system to help target people who are 'good candidates,' then it would add a lot of value to the application.
+
 <!-- Emails sent relevant to project -->
 ## Email Conversations
 ### Laura Kowalski-Bliss
@@ -13,6 +20,7 @@ Main thing here is that Laura showed me what they used for Allies and IBA. IBA a
 
 ### Mark Bennett
 - 02/06/2020 - Asked if ITS would be able to maintain project after completion and some different questions in terms of features. 02/11/21 - Still have not heard anything back - sent follow up asking for availability.
+
 <!-- Required meetings with mentor -->
 ## IBA capstone Mentoring
 ### Meeting 1 - 02/17/21
