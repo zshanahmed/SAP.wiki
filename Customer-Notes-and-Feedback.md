@@ -1,6 +1,3 @@
-<!-- Notes on the meeting (essentially a summary of important details of meeting -->
-# Notes
-
 <!-- zoom meetings outside of mentoring time -->
 ## Zoom meetings
 
