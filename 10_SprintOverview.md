@@ -1,18 +1,17 @@
 # Sprint 1 Overview
-In this sprint, we will be ...
+In this sprint, we will be setting up our production environment and implementing the admin's signing in functionality along with the Dashboard page
 
-Product Owner: 
-Scrum Master: 
+Product Owner: IBA / Elias
+Scrum Master: Asad Mahmood
 
 ## Team Capacity
 
-We believe our team's capacity for Sprint 1 is ... story points.
+We believe our team's capacity for Sprint 1 is 16 story points.
 
 ## Resources Needed
-- Azure account for ...
+- Azure account for 
 - GitHub, Travis CI, and CodeCov will ...
 - Docker set up will ...
-- ...
 
 ## Meeting Minutes
 [YYYY-MM-DD Sprint 2 Kickoff Meeting]()
