@@ -149,11 +149,11 @@ This lane contains all tasks that ....
 
 ## Test Plan
 
-TBB and BDD will be used for our test plan and choose code coverage as much as possible, but preferably we target a 90 percent of code coverage. We define our code coverage as the total number of lines visited by the test codes.
+TBB and BDD will be used for our test plan and choose code coverage as much as possible, but preferably we target a 90 percent of code coverage. We define our code coverage as the total number of lines visited by the test codes. 
 
-Before we merge any changes to our main branch, they need to pass the tests. For BDD, we expect our customers will review our product and provide us feedbacks regarding whether its behaviors meet their expectation. A feature is "done" when it passes all tests and a minimum of two reviewers have verified code/changes before being merged into the main branch.
+Before we merge any changes to our main branch, they need to pass the tests. For BDD, we expect our customers will review our product and provide us feedbacks regarding whether its behaviors meet their expectation. A feature is "done" when it passes all tests and a minimum of two reviewers have verified code/changes before being merged into the main branch. Anyone can merge; it doesn't matter who created the pull request.
 
-After every meeting with customers, tests need to be updated to match their new or modified expectations. 
+After every meeting with customers, tests need to be updated to match their new or modified expectations. Issues must be changed as well, but only if no one is assigned to it.
 
 The following requirements will also be enforced for testing:
 - Preferably 90% code coverage at all times
