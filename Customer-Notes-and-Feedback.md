@@ -21,8 +21,8 @@ Talked more about the product and what it would be used for. Turns out, IBA plan
 <!-- Required meetings with mentor -->
 ## IBA capstone Mentoring
 ### Meeting 1 - Elias, Brinda S. - 02/17/21
-### Meeting 2
-### Meeting 3
-### Meeting 4
-### Meeting 5
-### Meeting 6
+### Meeting 2 - Elias, Brinda S. - 
+### Meeting 3 - Elias, Brinda S. - 
+### Meeting 4 - Elias, Brinda S. - 
+### Meeting 5 - Elias, Brinda S. - 
+### Meeting 6 - Elias, Brinda S. -
