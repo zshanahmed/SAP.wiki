@@ -1,3 +1,14 @@
+# 2021-02-11 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Test plan presentation
+    - Sprint 1 planning
+- Work Completed
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+- When is our next meeting?
+    - 2021-02-12
+
 # 2021-02-10 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
