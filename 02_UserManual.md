@@ -166,6 +166,10 @@ TDD plan: Django test suite, which is built on top of Python framework. For code
 
 BDD plan: Pytest-bdd is used.
 
+## Security
+[python-csp](https://github.com/mozilla/django-csp)
+
+
  
 ## Task Acceptance Plans / Parallelization 
 
