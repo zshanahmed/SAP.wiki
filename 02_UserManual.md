@@ -162,9 +162,10 @@ The following requirements will also be enforced for testing:
 
 A more in-depth overview of the test plan is found here...
 
-TDD plan:
+TDD plan: Django test suite, which is built on top of Python framework. For code coverage, the django-nose package is used.
 
-BDD plan:
+BDD plan: Pytest-bdd is used.
+
  
 ## Task Acceptance Plans / Parallelization 
 
