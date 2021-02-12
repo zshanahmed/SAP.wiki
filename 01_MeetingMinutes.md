@@ -4,8 +4,9 @@
     - Test plan presentation
 - Work Completed
     - Detailed plan for BDD and TDD testing
+    - Assign roles for Test Plan Presentation
 - To-Do by Next Scrum Meeting
-
+    - Spring 1 plan
 - Team Tasks:
 - When is our next meeting?
     - 2021-02-12
