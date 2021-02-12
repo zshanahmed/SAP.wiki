@@ -16,7 +16,7 @@ Talked more about the product and what it would be used for. Turns out, IBA plan
 - 02/08/21 - Asked her if it would be possible to get demographics information from students via a web-form. 02/09/21 - Replied back and said this would not be possible for information that is not allowed to be publicly shared. Said she would ask if an exception could be made in this case.
 
 ### Mark Bennett
-- 02/06/2020 - Asked if ITS would be able to maintain project after completion and some different questions in terms of features. 02/11/21 - Still have not heard anything back - sent follow up asking for availability.
+- 02/06/2020 - Asked if ITS would be able to maintain project after completion and some different questions in terms of features. 02/11/21 - Still have not heard anything back - sent follow up asking for availability. Heard back after I sent the follow up email - It turns out that Mark Bennet doesn't know much, and directed me to ITS. I'm going to email some of my contacts within that department and see where it takes me.
 
 <!-- Required meetings with mentor -->
 ## IBA capstone Mentoring
