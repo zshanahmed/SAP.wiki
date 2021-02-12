@@ -2,9 +2,10 @@
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
     - Test plan presentation
-    - Sprint 1 planning
 - Work Completed
+    - Detailed plan for BDD and TDD testing
 - To-Do by Next Scrum Meeting
+
 - Team Tasks:
 - When is our next meeting?
     - 2021-02-12
