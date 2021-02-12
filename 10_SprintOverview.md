@@ -8,6 +8,8 @@ Scrum Master: Asad Mahmood
 
 We believe our team's capacity for Sprint 1 is 16 story points.
 
+## Burndown Chart
+
 ## Resources Needed
 - Azure account for 
 - GitHub, Travis CI, and CodeCov will ...
