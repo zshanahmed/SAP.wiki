@@ -1,3 +1,16 @@
+# 2021-02-12 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Sprint 1 planning
+- Work Completed
+    - Created burn down chart
+    - 
+- To-Do by Next Scrum Meeting
+    - Spring 1 plan
+- Team Tasks:
+- When is our next meeting?
+    
+
 # 2021-02-11 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
