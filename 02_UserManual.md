@@ -169,6 +169,9 @@ BDD plan: Pytest-bdd is used.
 ## Security
 [python-csp](https://github.com/mozilla/django-csp)
 
+## Performance testing
+[how to write performance tests](https://testdriven.io/blog/django-performance-testing/)
+
 
  
 ## Task Acceptance Plans / Parallelization 
