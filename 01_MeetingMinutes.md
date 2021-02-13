@@ -2,12 +2,15 @@
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
     - Sprint 1 planning
+    - Assign issues to developers
 - Work Completed
     - Created burn down chart
-    - 
+    - Added issues related to Login Epic that specify managements of signing up, ally logging in, admin logging in
 - To-Do by Next Scrum Meeting
-    - Spring 1 plan
+    - Database design
 - Team Tasks:
+    
+   
 - When is our next meeting?
     
 
