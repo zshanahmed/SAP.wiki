@@ -7,7 +7,7 @@ In this sprint, we will be setting up our production environment and implementin
 
 ## Team Capacity
 
-We believe our team's capacity for Sprint 1 is 16 story points.
+We believe our team's capacity for Sprint 1 is 23 story points.
 
 ## Burndown Chart
 
