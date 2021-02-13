@@ -1,8 +1,9 @@
 # Sprint 1 Overview
 In this sprint, we will be setting up our production environment and implementing the admin's signing in functionality along with the Dashboard page
 
-Product Owner: IBA / Elias
-Scrum Master: Asad Mahmood
+- Product Owner: IBA / Elias
+- Scrum Master: Asad Mahmood
+- Scribe Nam Le 
 
 ## Team Capacity
 
