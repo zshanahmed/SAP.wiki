@@ -8,6 +8,9 @@
     - Added issues related to Login Epic that specify managements of signing up, ally logging in, admin logging in
 - To-Do by Next Scrum Meeting
     - Database design
+    - Zeeshan: LoFi diagram Wiki
+    - Elias: BDD part of Wiki
+    - 
 - Team Tasks:
     
    
