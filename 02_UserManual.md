@@ -38,16 +38,10 @@ Travis CI is a free for public use hosted continuous integration service used to
 
 If you have inquiries or need assistance with the following parts of this project, be sure to contact the following people for the appropriate areas of your concerns. They will do their best to either assist with your inquiry or direct you to another person who can. (All members of the team will be responsible for being knowledgable in all of these areas, but the listed members will be the main point of contact, with the supports being the designated backup specialists.)
 
-- Product Owner - [first last](https://github.com/githubid) 
-- Scrum Master - 
-- Product Direction and Ownership, Acceptance Testing, Test User Involvement - 
-- Team Management and Involvement - 
-- Electron Application Deployment, Development, and Execution - 
-- Database Design and Management - 
-- Database Seeding - 
-- Docker Deployment and Management - 
-- GUI and Application Design - 
-- Backend Design and Development - 
+- Product Owner - Elias Shaeffer
+- Scrum Master - Asad mahmood (Sprint 1)
+- Product Direction and Ownership, Acceptance Testing, Test User Involvement - Elias Shaeffer
+- Scribe Nam Le (Sprint 1)
 
 ## Coding Style Guide
 
