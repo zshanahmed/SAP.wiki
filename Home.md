@@ -1,1 +1,1 @@
-Welcome to the 001_SEP2021 wiki!
+This is Team 1's documentation for SWEP. Below are the links to different pages.
