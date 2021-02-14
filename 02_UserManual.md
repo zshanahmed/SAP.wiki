@@ -158,14 +158,15 @@ A more in-depth overview of the test plan is found here...
 
 TDD plan: Django test suite, which is built on top of Python framework. For code coverage, the django-nose package is used.
 
-BDD plan: Pytest-bdd is used.
+BDD plan: pytest-bdd is used for step definitions and selenium for the web driver
+- [Selenium documentation](https://selenium-python.readthedocs.io/)
+- [pytest-bdd documentation](https://pytest-bdd.readthedocs.io/en/stable/)
 
 ## Security
 [python-csp](https://github.com/mozilla/django-csp)
 
 ## Performance testing
 [how to write performance tests](https://testdriven.io/blog/django-performance-testing/)
-
 
  
 ## Task Acceptance Plans / Parallelization 
