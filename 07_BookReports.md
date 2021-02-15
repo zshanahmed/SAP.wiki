@@ -1,12 +1,12 @@
-# First Name Last Name Team member 1
+# Elias Shaeffer
 
-## What type of resource was evaluated?
+## Book
 
-## What is the Title of the learning resource used?
+## Test-Driven Development with Python
 
-## What is the ISBN, URL, or other resource descriptors for the resource you reviewed?
-
-## Describe the main focus of the resource you evaluated to improve the impactfulness of your project.
+## ISBN: 9781449364823
+## Impact
+The main impact would be framing the things I learned in SELT in a python-specific context. It also will serve as a javascript reference/ tutorial. It Also goes over selenium which will be the webdriver for pytest-bdd.
 
 ## What parts of this resource did you read/watch/listen to.  Which parts did you skip.
 
