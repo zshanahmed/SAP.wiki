@@ -27,7 +27,10 @@ ZenHub is a free for public use service integrated directly into GitHub. By simp
 
 CodeCov is a free for public use hosted service that promotes proper code coverage throughout a project. It receives code coverage reports from each Travis CI build to the project and stores the data and visual representations of the data throughout time. It also will update the build to fail if less than our required coverage is met, ensuring that our testing requirements are met without developers having to run and update the coverage folders to check.
 
-### sentry
+### Sentry
+> [Sentry](https://github.com/getsentry/sentry-python/tree/master/examples/tracing)
+
+Sentry's SDK hooks into your runtime environment and automatically reports errors, exceptions, and rejections. The most common form of capturing is to capture errors. What can be captured as an error varies by platform. In general, if you have something that looks like an exception, it can be captured. For some SDKs, you can also omit the argument to capture_exception and Sentry will attempt to capture the current exception. It is also useful for manual reporting of errors or messages to Sentry.
 
 ### Travis CI
 > [Travis CI Master Page](https://travis-ci.org/dummyorg/dummyproj)
@@ -56,7 +59,6 @@ This section describes the coding style to be used for our project.
 * While naming values (variables, functions, etc), acronyms will be spelled out in all caps for readability.
 * No more than 3 blank lines in a row.
 * No more than 3 blank lines at the end of the file
-* ....
 
 
 ## Response Time Guide
@@ -115,31 +117,31 @@ This lane contains ..
 A task will move forward from the icebox once the team has decided that ...
 
 ### Backlog / To Do
-This lane contains all tasks for ...
+This lane contains all tasks for the stories that need to be done for the current sprint.
 
-A task will move forward from the backlog lane once ...
+A task will move forward from the backlog lane once the user story is being assigned and it is in progress under the assignees it has been assigned to.
 
 ### In Progress / Doing
-This lane contains all tasks that ...
+This lane contains all tasks that are in progress and requires further work/testing to be considered completed.
 
-A task will move forward from the in progress lane once ...
+A task will move forward from the in progress lane once the pull-request to it is being thoroughly reviewed and approved for its merge to master branch.
 
 ### Review / QA
-This lane contains all tasks that are ...
+This lane contains all tasks that are under review and the testing has not been completed yet.
 
-A task will move back to in progress/doing if ...
+A task will move back to in progress/doing if it is failing some tests or the code coverage is not enough (90%).
 
-A task will move forward to done / accepted if ...
+A task will move forward to done / accepted if it is passing all the tests and fulfill the acceptance criteria specified for it.
 
 ### Done / Accepted
-This lane contains all tasks that are currently ...
+This lane contains all tasks that are currently done and pass all the testing related to them and they fulfill the acceptance criteria specified.
 
-A task will move back to in progress/doing if ...
+A task will move back to in progress/doing if it is not passing all the tests or doesn't depict the specified criteria. It doesn't behave as the customer required it to be.
 
-A task will move forward to closed if ...
+A task will move forward to closed if it has been merged to master branch after a thorough PR review by at least two reviewers.
 
 ### Closed
-This lane contains all tasks that ....
+This lane contains all tasks that have been merged to main and their PR's have been closed after a thorough review by at least two reviewers. 
 
 ## Test Plan
 
