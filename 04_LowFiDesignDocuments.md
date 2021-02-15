@@ -1,9 +1,20 @@
 # General Pages
-Landing Page, Registration, and Login
+Login, Dashboard, Ally Profile View, Events
 
 
-Main Page
+## Main Page
+![Login Page](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/images/LOFI/Project_LOFI-1.jpg)
 
+## Dashboard
+![Dashboard](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/images/LOFI/Project_LOFI-2.jpg)
+
+## Ally Profile View
+![Ally Profile View](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/images/LOFI/Project_LOFI-3.jpg)
+
+## Events
+![Event Add](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/images/LOFI/Project_LOFI-4.jpg)
+
+![Event View](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/images/LOFI/Project_LOFI-5.jpg)
 
 # CRUD Interactions 
 
