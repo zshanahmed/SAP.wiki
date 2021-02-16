@@ -231,7 +231,36 @@ To then run this application, either ...
 ```bash
 ```
 
+### Behavior Tests
 
+run server in one terminal:
+```
+python manage.py runserver
+```
+
+In another terminal:
+```
+pytest
+```
+
+## What to Check
+Verify that the following are valid
+* all tests pass with no errors
+
+## Other Information
+### for mac
+You need to install chromedrivers and geckodrivers. Easiest way to do this on mac is to use homebrew:
+```
+brew install chromedriver
+brew install gecko
+```
+If running mac osx then you also need to run the following command:
+```
+xattr -d com.apple.quarantine /usr/local/bin/chromedrive
+```
+You also need to allow development mode in safari.
+1. Open safari and in your task bar go to Safari>Prefrences...>Advanced and select 'Show Development menu in menu bar'
+2. Select Develop>'Allow Remote Automation'
 
 ### Database Installation
 
