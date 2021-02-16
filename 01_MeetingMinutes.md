@@ -1,3 +1,22 @@
+# 2021-02-16 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+    - Elias: Completed BDD setup for Safari, Chrome
+    - Nam: created branch for Issue 1, started development on local repo
+    - Zeeshan: designed front end for user log-in page
+    - Asad: designed front end for dashboard
+    - Santhosh: research unit tests, helped team 2 CLI
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias, Asad: creating new IBA admin feature
+    - Asad: complete designing dashboard
+    - Santhosh: 
+    - Nam: try BDD test on linux
+- When is our next meeting?
+    - 2021-02-15
+
 # 2021-02-12 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
