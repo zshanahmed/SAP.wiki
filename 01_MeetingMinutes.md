@@ -10,8 +10,9 @@
     - Santhosh: research unit tests, helped team 2 CLI
 - To-Do by Next Scrum Meeting
 - Team Tasks:
-    - Elias, Asad: creating new IBA admin feature
-    - Asad: complete designing dashboard
+    - Elias, Asad: creating new IBA account feature
+    - Asad: complete designing front end for dashboard
+    - Zeeshan: design front end for user log-in page
     - Santhosh: unit tests
     - Nam: try BDD test on linux
 - When is our next meeting?
