@@ -1,3 +1,18 @@
+# 2021-02-17 MS Teams
+## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: continue yesterday's work
+    - Asad: design front end for dashboard, convert front end design to bootstrap theme
+    - Zeeshan: look at how user authentication work for Django, design front end for user log-in page
+    - Santhosh: continue yesterday's work, unit tests, complete deployment
+    - Nam: continue yesterday's work, user authentication
+- When is our next meeting?
+    - 2021-02-18
+
 # 2021-02-16 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
