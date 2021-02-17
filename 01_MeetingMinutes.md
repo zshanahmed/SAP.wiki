@@ -12,10 +12,10 @@
 - Team Tasks:
     - Elias, Asad: creating new IBA admin feature
     - Asad: complete designing dashboard
-    - Santhosh: 
+    - Santhosh: unit tests
     - Nam: try BDD test on linux
 - When is our next meeting?
-    - 2021-02-15
+    - 2021-02-17
 
 # 2021-02-12 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
