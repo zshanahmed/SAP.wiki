@@ -3,14 +3,14 @@
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
-    - Elias: Completed BDD setup for Safari, Chrome
+    - Elias: Completed BDD setup for Firefox, Safari, Chrome
     - Nam: created branch for Issue 1, started development on local repo
     - Zeeshan: designed front end for user log-in page
     - Asad: designed front end for dashboard
     - Santhosh: research unit tests, helped team 2 CLI
 - To-Do by Next Scrum Meeting
 - Team Tasks:
-    - Elias, Asad: creating new IBA account feature
+    - Elias, Asad: creating new IBA account feature, sharing (scrubbed) data
     - Asad: complete designing front end for dashboard
     - Zeeshan: design front end for user log-in page
     - Santhosh: unit tests
