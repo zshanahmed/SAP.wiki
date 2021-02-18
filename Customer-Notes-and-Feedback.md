@@ -7,6 +7,11 @@ Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project 
 ### 2nd meeting - Elias, Laura K. - 02/01/21
 Main thing here is that Laura showed me what they used for Allies and IBA. IBA and Interns already have a central database. Calendar maybe not so helpful. Got contact info of some different people at ITS who may be able to maintain/ help us set up database.
 
+### Check in with Laura - Elias, Laura K. - 02/18/21
+- Most important aspect of meeting was that Laura heard back from Mark Bennett and it was determined that we would be able to collect all the data we need: race/ethnicity, zipcode, if we received pell grant, gpa, first generation on a form hosted on our website. 
+- She was wondering about the costs associated with hosting the website, and I was unable to provide a solid answer. Based on this, I will create a new issue called costs that we can use as a way to try and figure out costs associated with our application. 
+- She was also wondering if anyone at ITS had gotten back to me on the MAUI/ SSO integration. No, they haven't. She said she was planning on sending me a document detailing how to allow for SSO and MAUI integration for dispatch, but I haven't gotten anything from her yet.
+
 ### Office hours meetup - Elias, Laura K. - 02/04/21
 Talked more about the product and what it would be used for. Turns out, IBA plans on using this partly as a way to recruit people for internships. If we could make a good system to help target people who are 'good candidates,' then it would add a lot of value to the application.
 
