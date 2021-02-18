@@ -3,6 +3,10 @@
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
+    - Zeeshan: opened PR #75
+    - Santhosh: opened PR #76
+    - Santhosh: approved and merged PR #75
+    - Nam: approved PR #75, #76
 - To-Do by Next Scrum Meeting
 - Team Tasks:
     - Elias: Met with customer to discuss project, plan on meeting with them tomorrow too. Getting started on the create IBA admin user feature.
