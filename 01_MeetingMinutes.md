@@ -1,3 +1,22 @@
+# 2021-02-18 MS Teams
+## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+    - Zeeshan: Made design for front-end. Implemented basic login-feature. 
+    - Santhosh: Created testing quarantine
+    - Asad: Looked at bootstrap for the dashboard
+    - Nam: getting things setup for development
+    - Elias: met with customer, wrote feature tests for create IBA admin feature
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: working on feature test, starting implementation
+    - Asad: going to create bootstrap page
+    - Zeeshan: Writing tests, work on front end
+    - Santhosh: Work on CI
+    - Nam: working with Zeeshan on front end.
+- When is our next meeting?
+    - 2021-02-19
 # 2021-02-17 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
