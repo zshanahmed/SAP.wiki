@@ -1,3 +1,21 @@
+# 2021-02-19 MS Teams
+## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
+- Agenda:
+    - Discussed what have been done/doing
+    - Discussed with Shriram about project progress
+- Work Completed
+    - All: continue to work on assigned issued 
+    - Elias: started discussion with Junk Alexander regarding MAUI integration
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: need a sandbox with login and dashboard feature
+    - Asad: going to create bootstrap page
+    - Zeeshan: Writing tests, work on front end
+    - Santhosh: Work on CI
+    - Nam: working with Zeeshan on front end.
+- When is our next meeting?
+    - 2021-02-22
+
 # 2021-02-18 MS Teams
 ## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
 - Agenda:
@@ -17,6 +35,7 @@
     - Nam: working with Zeeshan on front end.
 - When is our next meeting?
     - 2021-02-19
+
 # 2021-02-17 MS Teams
 ## Participation by: Santhosh, Zeeshan, Nam, Elias, and Asad
 - Agenda:
