@@ -1,3 +1,19 @@
+# 2021-02-22 MS Teams
+## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+    - Asad: frontend for Dashboard
+    - Zeeshan: frontend for Log-in page, Update Profile page, connect backend to frontend
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: work on creating admin user account
+    - Zeeshan: create tests
+    - Santhosh: work on BDD
+    - Nam: work on user type verification
+- When is our next meeting?
+    - 2021-02-23
+
 # 2021-02-19 MS Teams
 ## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
 - Agenda:
