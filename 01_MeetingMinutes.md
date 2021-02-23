@@ -1,3 +1,21 @@
+# 2021-02-23 MS Teams
+## Participation by: Santhosh, Elias, Nam
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+    - Zeeshan: user login tests
+    - Santhosh: CD implementation to azure cloud, update the master branch to trigger the pipeline run/check deployment process.
+    - Nam: basic about page, basic message board feature, basic support page
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: work on creating admin user account
+    - Zeeshan: forgot password page
+    - Santhosh: work on BDD
+    - Asad: admin profile use cases
+    - Nam: work on user type verification
+- When is our next meeting?
+    - 2021-02-24
+
 # 2021-02-22 MS Teams
 ## Participation by: Santhosh, Zeeshan, Elias, and Asad, Nam
 - Agenda:
