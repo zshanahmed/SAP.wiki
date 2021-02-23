@@ -8,5 +8,4 @@ https://azure.microsoft.com/en-us/pricing/details/postgresql/server/
 
 Currently the database is configured to run on the basic plan with only 1 core. This is sufficient for the workload we anticipate to have. We will be paying 29.78 $/MONTH for this
 
-![](file:///Users/santhosh/Desktop/Screen%20Shot%202021-02-23%20at%2010.54.29%20AM.png)
 
