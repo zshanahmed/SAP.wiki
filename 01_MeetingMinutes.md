@@ -1,3 +1,16 @@
+# 2021-02-25 MS Teams
+## Participation by: Santhosh, Elias, Nam
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Elias: work on creating admin user account
+    - Nam: work on user type verification
+    - PR from sandbox to master
+- When is our next meeting?
+    - 2021-02-26
+
 # 2021-02-24 MS Teams
 ## Participation by: Santhosh, Elias, Nam
 - Agenda:
