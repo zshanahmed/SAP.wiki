@@ -15,6 +15,9 @@ Main thing here is that Laura showed me what they used for Allies and IBA. IBA a
 ### Office hours meetup - Elias, Laura K. - 02/04/21
 Talked more about the product and what it would be used for. Turns out, IBA plans on using this partly as a way to recruit people for internships. If we could make a good system to help target people who are 'good candidates,' then it would add a lot of value to the application.
 
+### Another meeting with Laura - Elias, Laura K. - 02/25/21
+Spoke with Laura about the program, showed her webpage. She brought up the possibility of using a seperate server to store data.
+
 <!-- Emails sent relevant to project -->
 ## Email Conversations
 ### Laura Kowalski-Bliss
