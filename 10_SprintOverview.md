@@ -12,5 +12,5 @@ We believe our team's capacity for Sprint 1 is 23 story points.
 ## Burndown Chart
 
 ## Links
-[Meeting Minutes](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
-[Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint1Retrospective)
+- [Meeting Minutes](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
+- [Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint1Retrospective)
