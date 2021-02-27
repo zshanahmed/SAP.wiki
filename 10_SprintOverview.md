@@ -3,7 +3,7 @@ In this sprint, we will be setting up our production environment and implementin
 
 - Product Owner: IBA / Elias
 - Scrum Master: Asad Mahmood
-- Scribe Nam Le 
+- Scribe: Nam Le 
 
 ## Team Capacity
 
