@@ -8,6 +8,7 @@
     - All: discuss merge conflicts
 - To-Do by Next Scrum Meeting
 - Team Tasks:
+    - Sprint 1 retrospective and presentation
     - Discuss Sprint 2 plan
 - When is our next meeting?
     - 2021-02-27
