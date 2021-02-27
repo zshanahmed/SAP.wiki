@@ -17,7 +17,7 @@ We believe our team's capacity for Sprint 1 is 23 story points.
 - Docker set up will ...
 
 ## Meeting Minutes
-[YYYY-MM-DD Sprint 2 Kickoff Meeting]()
+[YYYY-MM-DD Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
 
 [YYYY-MM-DD Scrum Meeting]()
 
