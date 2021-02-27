@@ -3,14 +3,11 @@
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
-    - Nam: create unit tests for login_success
-    - Elias: modify BDD tests and html for user creation
-    - Santhosh
-    - All: discuss merge conflicts
+    - All: Created PPT presentation for Sprint 1 review
+    - Practiced presentation
 - To-Do by Next Scrum Meeting
 - Team Tasks:
-    - Sprint 1 retrospective and presentation
-    - Discuss Sprint 2 plan
+    - 
 - When is our next meeting?
     - 2021-02-02
 
