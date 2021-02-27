@@ -21,6 +21,7 @@ Spoke with Laura about the program, showed her webpage. She brought up the possi
 <!-- Emails sent relevant to project -->
 ## Email Conversations
 ### Laura Kowalski-Bliss
+- 02/26/21 - I believe we have the go-ahead to go ahead and ask questions about GPA and stuff. I went ahead and asked Laura if we could make forms to collect yes or no answers for a battery of questions about a particular Undergraduate students
 - 02/08/21 - Asked her if it would be possible to get demographics information from students via a web-form. 02/09/21 - Replied back and said this would not be possible for information that is not allowed to be publicly shared. Said she would ask if an exception could be made in this case.
 
 ### Mark Bennett
