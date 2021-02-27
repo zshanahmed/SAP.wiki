@@ -1,5 +1,19 @@
+# 2021-02-26 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan
+- Agenda:
+    - Discussed what have been done/doing
+- Work Completed
+    - Nam: create unit tests for login_success
+    - Elias: modify BDD tests and html for user creation
+    - All: discuss merge conflicts
+- To-Do by Next Scrum Meeting
+- Team Tasks:
+    - Discuss Sprint 2 plan
+- When is our next meeting?
+    - 2021-02-27
+
 # 2021-02-25 MS Teams
-## Participation by: Santhosh, Elias, Nam
+## Participation by: Santhosh, Elias, Nam, Zeeshan
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
@@ -27,7 +41,7 @@
     - 2021-02-25
 
 # 2021-02-23 MS Teams
-## Participation by: Santhosh, Elias, Nam
+## Participation by: Santhosh, Elias, Nam, Zeeshan
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
