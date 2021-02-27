@@ -3,7 +3,7 @@
 - Nam: Communication was effective among team members
 - Santhosh: Able to complete what we set out to complete.
 - Asad: User stories were clear and Independent of each other. 
-- Zeeshan: We did well in creating Pull Request and managing branches for each feature we were working on. Moreover, we also did good work in pair programming and supported each other in whatever way we could help each other.
+- Zeeshan: We did well in creating Pull Request and managing branches for each feature we were working on. Moreover, we also did good work in pair programming and supported each other in whatever way we could.
 
 # What did not work in this sprint
 - Elias: Point system was not accurate and issues not linked to pull requests. Need to do better with testing, specifically bdd. Need to challenge each other and speak up when we think something is wrong, although was are doing 'okay' at this.
