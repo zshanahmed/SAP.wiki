@@ -11,10 +11,5 @@ We believe our team's capacity for Sprint 1 is 23 story points.
 
 ## Burndown Chart
 
-## Resources Needed
-- Azure account for 
-- GitHub, Travis CI, and CodeCov will ...
-- Docker set up will ...
-
 ## Meeting Minutes
 [Meeting Minutes](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
