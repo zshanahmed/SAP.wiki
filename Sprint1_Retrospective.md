@@ -1,5 +1,5 @@
 # What worked in this sprint
-- Elias: I feel like I did a good job with TDD & BDD when creating my feature. Everyone worked together and we had good dynamic; this allowed us to have a reasonable velocity.
+- Elias: I feel like I did a good job with TDD & BDD when creating my feature. Everyone worked together and we had good dynamic; this allowed us to have a reasonable velocity. Really good code coverage.
 - Nam: Communication was effective among team members
 - Santhosh: Able to complete what we set out to complete.
 - Asad: User stories were clear and Independent of each other. 
