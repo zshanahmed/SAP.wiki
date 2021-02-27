@@ -1,18 +1,18 @@
 # 2021-02-27 MS Teams
-## Participation by: Santhosh, Elias, Nam, Zeeshan
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
     - All: Created PPT presentation for Sprint 1 review
     - Practiced presentation
 - To-Do by Next Scrum Meeting
+    - Sprint 2 planning
 - Team Tasks:
-    - 
 - When is our next meeting?
-    - 2021-02-02
+    - 2021-03-01
 
 # 2021-02-26 MS Teams
-## Participation by: Santhosh, Elias, Nam, Zeeshan
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
@@ -27,7 +27,7 @@
     - 2021-02-27
 
 # 2021-02-25 MS Teams
-## Participation by: Santhosh, Elias, Nam, Zeeshan
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
@@ -40,7 +40,7 @@
     - 2021-02-26
 
 # 2021-02-24 MS Teams
-## Participation by: Santhosh, Elias, Nam
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
@@ -55,7 +55,7 @@
     - 2021-02-25
 
 # 2021-02-23 MS Teams
-## Participation by: Santhosh, Elias, Nam, Zeeshan
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discussed what have been done/doing
 - Work Completed
