@@ -1,3 +1,20 @@
+# 2021-03-2 MS Teams
+## Participation by: Elias, Nam, Asad
+- Agenda:
+    - Talk about what we have accomplished so far
+- Work Completed
+    - Nam: completed some testing on feature implemented in last spring
+    - Asad: completed some testing on feature implemented in last spring
+    - Elias: Created sign-up page and made some migrations/testing for signup.
+- To-Do by Next Scrum Meeting
+    - Nam: Finish testing and make pr to sandbox. get started with forgot password feature
+    - Asad: Working on BDD for update profile and change password
+    - Elias: review Asads pr and then try and finish bdd for sign-up
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-03
+
 # 2021-03-1 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
@@ -9,7 +26,7 @@
     - Start with the stories assigned to each group member
 - Team Tasks:
 - When is our next meeting?
-    - 2021-03-03
+    - 2021-03-02
 
 
 # 2021-02-27 MS Teams
