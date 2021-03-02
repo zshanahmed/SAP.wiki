@@ -3,8 +3,8 @@
 - Agenda:
     - Talk about what we have accomplished so far
 - Work Completed
-    - Nam: completed some testing on feature implemented in last spring
-    - Asad: completed some testing on feature implemented in last spring
+    - Nam: completed some testing on feature implemented in last sprint. Reviewed PR #102
+    - Asad: completed some testing on feature implemented in last sprint
     - Elias: Created sign-up page and made some migrations/testing for signup.
 - To-Do by Next Scrum Meeting
     - Nam: Finish testing and make pr to sandbox. get started with forgot password feature
