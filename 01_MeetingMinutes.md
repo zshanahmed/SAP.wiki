@@ -1,3 +1,24 @@
+# 2021-03-3 MS Teams
+## Participation by: Elias, Nam, Asad
+- Agenda:
+    - Talk about what we have accomplished so far
+- Work Completed
+    - Nam: Finished unit testing for forgot password feature
+    - Asad: Acceptance testing for change profile and edit profile
+    - Elias: Met with customer and discussed further things to add also wrote acceptance testing
+    - Santhosh: Wrote unit tests for latest release
+    - Zeeshan: Worked on front-end that changes form content based on role
+- To-Do by Next Scrum Meeting
+    - Nam: Complete the forgot password feature and create PR for that
+    - Asad: Working on BDD for update profile and change password
+    - Elias: review Asads pr and then try and finish bdd for sign-up
+    - Santhosh: Work on Jenkins integration for CI/CD
+    - Zeeshan: Finish front-end for Sign-up and also get the backend work done
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-04
+
 # 2021-03-2 MS Teams
 ## Participation by: Elias, Nam, Asad
 - Agenda:
