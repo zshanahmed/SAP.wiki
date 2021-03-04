@@ -1,3 +1,24 @@
+# 2021-04-3 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss what we have been doing
+- Work Completed
+    - Nam: Successfully configured SendGrid for the feature and sent mail to personal email
+    - Asad: Completed acceptance test on change password
+    - Elias: Worked further on backend and did some changes to ally model for additional fields
+    - Santhosh: Looking into Jenkins and see how integration goes
+    - Zeeshan: Pair programmed with Elias on backend and worked on backend for signup
+- To-Do by Next Scrum Meeting
+    - Nam: Email working and working on forgot password feature
+    - Asad: Working on view profile for allies
+    - Elias: Finish the backend for signup 
+    - Santhosh: Finish on Jenkins and how the integration
+    - Zeeshan: Finish front-end for Sign-up and also get the backend work done
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-04
+
 # 2021-03-3 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
