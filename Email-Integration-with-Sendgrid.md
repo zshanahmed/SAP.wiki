@@ -1,0 +1,1 @@
+Please follow these step to check if email integration work correctly on your machine.
