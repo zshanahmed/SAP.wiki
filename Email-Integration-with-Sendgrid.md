@@ -1,6 +1,8 @@
 Please follow these step to check if email integration work correctly on your machine.
 
-### Add Sendgrid API key to json
+### I. Add Sendgrid API key to a .json file
+1) Create 
+
 
 
 `git checkout email_integration-nam`
