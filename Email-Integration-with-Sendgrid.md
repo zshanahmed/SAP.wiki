@@ -9,5 +9,5 @@
 
 
 ### List of Verified Senders
-You can only send emails from verified senders. Make sure that the `from_email=` field is one of the below addresses
+Sendgrid can only send emails on behalf of **verified** senders. Make sure that the `from_email=` field is one of the below addresses
 - team1sep@hotmail.com
