@@ -9,4 +9,4 @@
 
 
 ### List of Verified Senders
-**team1sep@hotmail.com**
+- team1sep@hotmail.com
