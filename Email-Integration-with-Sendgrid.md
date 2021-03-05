@@ -1,4 +1,4 @@
-### Please follow these step to check if email integration work correctly on your machine.
+### Please follow these steps to check if email integration work correctly on your machine.
 
 1) `git checkout email_integration-nam`
 2) Create environment variable called `SENDGRID_API_KEY` which stores the API key (please look for it in MS Teams chat). Please note that the key name should be consistent across development and production server, which is `SENDGRID_API_KEY`, otherwise unit tests that uses the key will fail.
