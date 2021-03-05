@@ -9,4 +9,5 @@
 
 
 ### List of Verified Senders
+You can only send emails from below senders:
 - team1sep@hotmail.com
