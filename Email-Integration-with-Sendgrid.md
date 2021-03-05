@@ -1,5 +1,8 @@
 Please follow these step to check if email integration work correctly on your machine.
 
+### Add Sendgrid API key to json
+
+
 `git checkout email_integration-nam`
 
 - Open `send_email_sample.py`, which locates in project directory. This is the minimal needed code when you need to send an email with a sender's identity, email's title and body.
