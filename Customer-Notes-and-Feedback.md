@@ -38,6 +38,12 @@ Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project 
 - 02/25/2021 - Said the idea about collecting and storing data would not be possible
 - 02/17/2021 - Asked about MAUI setup and university of Iowa SSO
 
+### Registrar
+- 03/07/21 - Sent email asking if it would be possible to update information on class standing/ major automatically using MAUI.
+
+### Identity Management
+- 03/07/21 - Asked about using University of Iowa SSO to verify students that sign up for science alliance portal.
+
 <!-- Required meetings with mentor -->
 ## IBA capstone Mentoring
 ### Meeting 1 - Elias, Brinda S. - 02/17/21
