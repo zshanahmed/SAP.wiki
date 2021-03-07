@@ -43,6 +43,7 @@ Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project 
 ### Meeting 1 - Elias, Brinda S. - 02/17/21
 Went over product backlog. Asked about blockers and I told them that we were having issues with retrieving data on students.
 ### Meeting 2 - Elias, Brinda S. - 
+Showed Brinda questionnaire feature, and she told me to get rid of gpa, and instead add a information disclosure. Asked about calendar feature and if students would be able to sign up for events using it.
 ### Meeting 3 - Elias, Brinda S. - 
 ### Meeting 4 - Elias, Brinda S. - 
 ### Meeting 5 - Elias, Brinda S. - 
