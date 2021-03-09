@@ -1,3 +1,24 @@
+# 2021-03-9 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss what we have been doing
+- Work Completed
+    - Nam: Had some progress on front-end view for forgot password
+    - Asad: Finished feature for profile view
+    - Elias: Finished signup feature
+    - Santhosh: Finished integration with Jenkins
+    - Zeeshan: Finished signup feature with Elias
+- To-Do by Next Scrum Meeting
+    - Nam: Working on forgot password feature
+    - Asad: Working on edit profile feature
+    - Elias: Working on further investigating UIOWA SSO and writing missing tests
+    - Santhosh: Working on delete profile
+    - Zeeshan: Working on missing tests
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-11
+
 # 2021-03-5 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
