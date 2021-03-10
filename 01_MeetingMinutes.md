@@ -1,3 +1,25 @@
+# 2021-03-10 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss what we have been doing
+- Work Completed
+    - Nam: Studied some ways to generate token for forgot password
+    - Asad: Added requested changes to view ally profile page based on their university role
+    - Elias: Met with Laura about required fields from ITS database and fixed bug in testing
+    - Santhosh: Working on bringing the MS Azure WebApp back up
+    - Zeeshan: Fixed bug in testing
+- To-Do by Next Scrum Meeting
+    - Nam: Working on backend of generating token for forgot password
+    - Asad: Will be working on edit profile
+    - Elias: Working on further investigating UIOWA SSO and writing missing tests
+    - Santhosh: Working on trying to get the WebApp back up
+    - Zeeshan: Work on SSO 
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-11
+
+
 # 2021-03-9 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
@@ -17,7 +39,7 @@
 - Team Tasks:
     - N/A
 - When is our next meeting?
-    - 2021-03-11
+    - 2021-03-10
 
 # 2021-03-5 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
