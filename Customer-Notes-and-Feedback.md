@@ -43,6 +43,7 @@ Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project 
 
 ### Identity Management
 - 03/07/21 - Asked about using University of Iowa SSO to verify students that sign up for science alliance portal.
+- 03/07/21 - Heard back from University of Iowa account management and got a pretty good idea about what they use for SSO. It seems pretty easy to integrate. They need a couple things for us though so we would need to make a meeting with the customer so I can talk with them about what we need.
 
 <!-- Required meetings with mentor -->
 ## IBA capstone Mentoring
