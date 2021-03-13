@@ -1,20 +1,20 @@
 ## Sprint 2 Retrospective
 # What worked in this sprint
-- Elias:
+- Elias: Started early on my feature and practiced good TDD & BDD with Zeeshan. 
 - Nam:
 - Santhosh:
 - Asad:
 - Zeeshan:
 
 # What did not work in this sprint
-- Elias:
+- Elias: Some features were without proper testing at the end. We chose too many stories, and were not able to complete them all.
 - Nam:
 - Santhosh:
 - Asad:
 - Zeeshan:
 
 # What we will start doing
-- Elias:
+- Elias: Lower number of points chosen for each sprint, and try to break down stories even further if possible. 
 - Nam:
 - Santhosh:
 - Asad:
