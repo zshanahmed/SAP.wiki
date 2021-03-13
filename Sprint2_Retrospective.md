@@ -2,14 +2,14 @@
 # What worked in this sprint
 - Elias: Started early on my feature and practiced good TDD & BDD with Zeeshan. 
 - Nam:
-- Santhosh:Pointed the user stories more appropriately this sprint. The points reflected the complexity of sprint 2 stories relatively better than sprint 1
+- Santhosh: Pointed the user stories more appropriately this sprint. The points reflected the complexity of sprint 2 stories relatively better than sprint 1
 - Asad: Was able to complete Unit and Acceptance tests for all completed features.
 - Zeeshan:
 
 # What did not work in this sprint
 - Elias: Some features were without proper testing at the end. We chose too many stories, and were not able to complete them all.
 - Nam:
-- Santhosh:Didn’t know how Jenkins operates. Should have backed out from Jenkins implementation a bit early. Realized that it’s a bit of an overkill only after integrating it for CI CD. Ideal scenario would have been to realize this before starting to work on anything
+- Santhosh: Didn’t know how Jenkins operates. Should have backed out from Jenkins implementation a bit early. Realized that it’s a bit of an overkill only after integrating it for CI CD. Ideal scenario would have been to realize this before starting to work on anything
 - Asad: Choose too many stories. Still in the process of locking down our sprint velocity.
 - Zeeshan:
 
