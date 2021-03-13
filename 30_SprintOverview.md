@@ -1,9 +1,15 @@
 # Sprint 3 Overview
 In this sprint, we will be ..
 
-Product Owner: 
+Product Owner: Zeeshan
 
-Scrum Master: 
+Scrum Master: Elias
+
+Scribe: Santhosh
+
+Testing Goat: Asad
+
+UI Lead: Nam Le 
 
 ## Team Capacity
 We believe our team's capacity for Sprint 3 is ...
