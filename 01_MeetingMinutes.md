@@ -1,3 +1,16 @@
+# 2021-03-13 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Planning user stories for Sprint 3
+- Work Completed
+    - All: Assigned user stories to each group member
+    - Discussed and added new user stories to the board
+- To-Do by Next Scrum Meeting
+    - Start with the stories assigned to each group member
+- Team Tasks:
+- When is our next meeting?
+    - 2021-03-16
+
 # 2021-03-12 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
