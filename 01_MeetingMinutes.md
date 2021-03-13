@@ -5,6 +5,7 @@
 - Work Completed
     - All: Assigned user stories to each group member
     - Discussed and added new user stories to the board
+    - Prepared the Mid term presentation
 - To-Do by Next Scrum Meeting
     - Start with the stories assigned to each group member
 - Team Tasks:
