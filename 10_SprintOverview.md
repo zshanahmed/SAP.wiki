@@ -10,7 +10,7 @@ In this sprint, we will be setting up our production environment and implementin
 We believe our team's capacity for Sprint 1 is 23 story points.
 
 ## Burndown Chart
-![burndown](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/Screen%20Shot%202021-02-26%20at%207.07.31%20PM.png)
+![burndown](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/sprint1_burndown.png?token=AQXGL4DZSHCYQQ3CTZQLQQTAKY6IE)
 Burndown looks strange because we forgot to link issues to github, leading to many stories remaining open.
 
 ## Links
