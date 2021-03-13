@@ -2,20 +2,20 @@
 # What worked in this sprint
 - Elias: Started early on my feature and practiced good TDD & BDD with Zeeshan. 
 - Nam:
-- Santhosh:
+- Santhosh:Pointed the user stories more appropriately this sprint. The points reflected the complexity of sprint 2 stories relatively better than sprint 1
 - Asad: Was able to complete Unit and Acceptance tests for all completed features.
 - Zeeshan:
 
 # What did not work in this sprint
 - Elias: Some features were without proper testing at the end. We chose too many stories, and were not able to complete them all.
 - Nam:
-- Santhosh:
+- Santhosh:Didn’t know how Jenkins operates. Should have backed out from Jenkins implementation a bit early. Realized that it’s a bit of an overkill only after integrating it for CI CD. Ideal scenario would have been to realize this before starting to work on anything
 - Asad: Choose too many stories. Still in the process of locking down our sprint velocity.
 - Zeeshan:
 
 # What we will start doing
 - Elias: Lower number of points chosen for each sprint, and try to break down stories even further if possible. 
 - Nam:
-- Santhosh:
+- Santhosh: Need to be a bit more practical when pulling stories into the sprint backlog. May 30-35 points would be ideal for each sprint. Felt we added a lot of stories and we had to put into a LOT of effort to get the stories done
 - Asad: Adjust story points somewhere between those of Sprint 1 and 2.
 - Zeeshan:
