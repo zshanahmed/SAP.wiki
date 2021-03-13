@@ -12,10 +12,10 @@ Testing Goat: Asad
 UI Lead: Nam Le 
 
 ## Team Capacity
-We believe our team's capacity for Sprint 3 is ...
+We believe our team's capacity for Sprint 3 is 40-45 Story Points
 
 ## Resources Needed
-- 
+- University of Iowa SSO/ a better pusher account.
 - 
 
 ## Meeting Minutes
