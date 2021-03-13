@@ -1,3 +1,24 @@
+# 2021-03-12 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss what we have been doing
+- Work Completed
+    - Nam: Had some progress on testing the forgot password feature
+    - Asad: Looked into edit profile feature
+    - Elias: Worked with nam on forgot password feature
+    - Santhosh: Brought the site back up
+    - Zeeshan: Worked on delete profile feature and done with front-end
+- To-Do by Next Scrum Meeting
+    - Nam: Working on testing for forgot password feature
+    - Asad: Pair program with Zeeshan on delete profile feature
+    - Elias: Working on feature testing for forgot password
+    - Santhosh: Configure GitHub Actions with the new Azure WebApp
+    - Zeeshan: Working on delete profile feature
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-13
+
 # 2021-03-11 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
