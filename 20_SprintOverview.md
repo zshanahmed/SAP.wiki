@@ -18,6 +18,4 @@ We believe our team's capacity for Sprint 2 is 44
 
 [2021-03-1 Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
 
-[YYYY-MM-DD Scrum Meeting]()
-
-[YYYY-MM-DD Sprint Retrospective]()
+[2021-03-13 Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint2_Retrospective)
