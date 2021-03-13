@@ -14,6 +14,9 @@ We believe our team's capacity for Sprint 2 is 44
 - For email functionality we are planning to use SendGrid, Azure Mail Services
 - Jenkins for CI/CD
 
+## Burndown Chart
+![](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/documentation/images/Sprint2_Burndown.png)
+
 ## Meeting Minutes
 
 [2021-03-1 Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
