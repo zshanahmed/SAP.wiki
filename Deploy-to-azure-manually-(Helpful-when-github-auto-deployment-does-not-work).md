@@ -10,8 +10,8 @@ Check if az cli is installed successfully
 
 Login to azure account
 - az login (this will open the default browser where you will have to login with your azure creds. Once logged in close the browser tab and return to terminal)
-You should see an output like on your terminal if the login was successful
-[
+- You should see an output like on your terminal if the login was successful
+- [
   {
     "cloudName": "AzureCloud",
     "homeTenantId": "ea***********************",
