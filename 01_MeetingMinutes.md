@@ -1,3 +1,25 @@
+# 2021-03-61 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss what we have been doing
+- Work Completed
+    - Nam: Fixed a bug on forgot password and created shell script to overcome test coverage bug
+    - Asad: Worked on edit ally feature
+    - Elias: Fixed the column length for Student type (fixed a bug). Worked on the upload download feature frontend
+    - Santhosh: Worked on the pipeline failure. Tried to get manual deployment done and prepared a shell script to get the job done
+    - Zeeshan: Working on ally dashboard
+- To-Do by Next Scrum Meeting
+    - Nam: Will be working on Adding some content to mid term presentation
+    - Asad: Continue working on edit ally feature
+    - Elias: Will be working on Adding some content to mid term presentation and continue working on upload download feature
+    - Santhosh: Finish up the shell script for manual deployment done and work on presentation
+    - Zeeshan: Will be working on Adding some content to mid term presentation
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-17
+
+
 # 2021-03-13 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
