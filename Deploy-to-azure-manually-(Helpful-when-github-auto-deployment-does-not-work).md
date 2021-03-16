@@ -50,10 +50,10 @@ The command will output an endpoint like this
 the username and pass are same as the one you specified in the previous step
 
 Set a new remote in git using the following url
-- git remote add azure _**the url generated in the previous step**_
+- git remote add azure `the url generated in the previous step`
 
 Now push the code to azure
-- git push azure `_git branch name you want to push to azure_`
+- git push azure `git branch name you want to push to azure`
 - Ideally it would be “git push azure master” if you have the code on your master branch on azure webapp
 
 Now you should see your code getting deployed to azure via the terminal
