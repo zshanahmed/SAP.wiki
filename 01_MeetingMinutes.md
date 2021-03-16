@@ -1,4 +1,4 @@
-# 2021-03-61 MS Teams
+# 2021-03-16 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
     - Discuss what we have been doing
@@ -9,7 +9,7 @@
     - Santhosh: Worked on the pipeline failure. Tried to get manual deployment done and prepared a shell script to get the job done
     - Zeeshan: Working on ally dashboard
 - To-Do by Next Scrum Meeting
-    - Nam: Will be working on Adding some content to mid term presentation
+    - Nam: Will be working on adding some content to mid term presentation
     - Asad: Continue working on edit ally feature
     - Elias: Will be working on Adding some content to mid term presentation and continue working on upload download feature
     - Santhosh: Finish up the shell script for manual deployment done and work on presentation
