@@ -32,8 +32,8 @@ Login to azure account
 
 Clone your git repo (Don’t use the repo you use for development as might have database file, coverage reports and some credential files that are not uploaded to git for a reason)
 - cd ~/Downloads 
-- git clone <git repo>
-- cd <your git repo>
+- git clone _**your git repo**_
+- cd _**<your git repo>**_
 
 Create deployment credentials using the following command
 - az webapp deployment user set --user-name <username> --password <password>
