@@ -58,5 +58,6 @@ Now push the code to azure
 - Ideally it would be “git push azure master” if you have the code on your master branch on azure webapp
 
 Now you should see your code getting deployed to azure via the terminal
+(Creation of virtual env, installing the packages in requirements.txt, etc. will be visible on the terminal)
 
 
