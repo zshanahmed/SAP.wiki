@@ -56,7 +56,6 @@ Now push the code to azure
 - git push azure <git branch name you want to push to azure>
 - Ideally it would be “git push azure master” if you have the code on your master branch on azure webapp
 
-Now you should see your code getting deployed to azure like this 
-![](https://photos.app.goo.gl/uLdjMJXF7B7qVLMw9)
+Now you should see your code getting deployed to azure via the terminal
 
 
