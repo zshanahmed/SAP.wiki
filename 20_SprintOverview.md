@@ -2,9 +2,13 @@
 In this sprint, we will work on Signup feature (including questionnaire), Forgot Password, View/Delete/Edit Ally profile, Fixing acceptance testing of change username and password. We will also add unit tests for Ally Profile so that they cannot view forbidden pages. 
 
 Product Owner: Nam
+
 Scrum Master: Santosh
+
 Scribe: Zeeshan
+
 Testing goat: Elias 
+
 UI Lead: Asad
 
 ## Team Capacity
