@@ -37,7 +37,7 @@ Clone your git repo (Don’t use the repo you use for development as might have 
 
 Create deployment credentials using the following command
 - az webapp deployment user set --user-name _**someusername**_ --password _**somepassword**_
-This username and password need not be the same as your azure login credentials. 
+- This username and password need not be the same as your azure login credentials. 
 
 Retrieve the git endpoint with azure cli to which we will be pushing the code to
 - az webapp deployment source config-local-git --resource-group _**your resource group**_ --name _**Your webapp name**_
