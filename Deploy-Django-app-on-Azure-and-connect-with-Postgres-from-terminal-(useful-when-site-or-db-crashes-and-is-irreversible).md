@@ -24,12 +24,14 @@
 Note down the host, username and password generated in a temporary file
  
 * create azure app using the following command
+
 `az webapp up --resource-group DjangoPostgres-tutorial-rg --location westus2 --sku F1 --name sep-iba-team1`
 
 The app name is “sep-team1-iba”
 ‘F1’ stands for free plan, use ‘B1’ for basic plan. B1 is a paid plan
  
 * Connect the app with the postgres database
+
 `az webapp config appsettings set --settings DBHOST="septeam1" DBNAME="pollsdb" DBUSER="<postgres username generated in previous step>>" DBPASS="<postgres password generated in previous step>"`
 
 ONE COMMON MISTAKE THAT I MADE IS SPECIFY DB_USER as “prizePudding5@septeam1” which is INCORRECT. DB_USER should only be “prizePudding5”
@@ -39,6 +41,7 @@ az webapp config appsettings set --settings DBHOST="septeam1" DBNAME="pollsdb" D
 
 
 * Go to the following url in the browser to login to the server and run the follwoing commands
+
 https://_**your-app-name**_.scm.azurewebsites.net/webssh/host
 
 https://sep-iba-team1.azurewebsites.net/
