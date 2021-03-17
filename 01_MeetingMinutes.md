@@ -1,7 +1,7 @@
 # 2021-03-17 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
-    - Discuss about presentation
+    - Discuss about presentation and progress
 - Work Completed
     - Nam: Pushed the bug fixes for forgot password to sandbox and master
     - Asad: Worked on edit ally feature
