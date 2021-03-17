@@ -1,3 +1,24 @@
+# 2021-03-17 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about presentation
+- Work Completed
+    - Nam: Pushed the bug fixes for forgot password to sandbox and master
+    - Asad: Worked on edit ally feature
+    - Elias: Working on download / upload csv feature
+    - Santhosh: Modifies the pipeline script to retain artifacts only for 7 days and activated a cron script to run every day and delete artifacts older than 7 days
+    - Zeeshan: Working on ally dashboard
+- To-Do by Next Scrum Meeting
+    - Nam: Will be working on adding some content to mid term presentation
+    - Asad: Continue working on edit ally feature
+    - Elias: Will continue working on upload download feature
+    - Santhosh: Work on presentation and adding wiki page explaining which parts of the code are not covered
+    - Zeeshan: Will be working on Adding some content to mid term presentation and work on ally dashboard feature
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-18
+
 # 2021-03-16 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
