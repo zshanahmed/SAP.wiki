@@ -39,7 +39,9 @@ az webapp config appsettings set --settings DBHOST="septeam1" DBNAME="pollsdb" D
 
 
 * Go to the following url in the browser to login to the server and run the follwoing commands
-https://<app-name>.scm.azurewebsites.net/webssh/host
+https://_**your-app-name**_.scm.azurewebsites.net/webssh/host
+
+https://sep-iba-team1.azurewebsites.net/
 
 ## Run the following commands in the shell window on the browser
  
@@ -70,4 +72,4 @@ cd $APP_PATH
 
 http://_app-name_.azurewebsites.net
 
-https://sep-team1-iba.azurewebsites.net/
+https://sep-iba-team1.azurewebsites.net/
