@@ -1,3 +1,25 @@
+# 2021-03-18 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about presentation and progress
+- Work Completed
+    - Nam: Worked on the presentation
+    - Asad: Worked on edit ally feature
+    - Elias: Done with download / upload csv feature
+    - Santhosh: Created 2 wiki pages (Files excluded from test coverage and creating the app from terminal) and worked on presentation. Working on create event page
+    - Zeeshan: Working on ally dashboard and resources page
+- To-Do by Next Scrum Meeting
+    - Nam: Will be working on adding some content to mid term presentation
+    - Asad: Continue working on edit ally feature
+    - Elias: Will make a PR to sandbox after finishing up
+    - Santhosh: Work on presentation and adding wiki page explaining which parts of the code are not covered
+    - Zeeshan: Working on ally dashboard feature
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-19
+
+
 # 2021-03-17 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
