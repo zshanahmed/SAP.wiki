@@ -5,9 +5,9 @@
 - Work Completed
     - Nam: Reviewed Elias's PR. Started working on User signup verification
     - Asad: Worked on edit ally feature
-    - Elias: Done with download
+    - Elias: Completed download feature
     - Santhosh: Working on create event screen
-    - Zeeshan: Pushed a bug fix for delete user. Working on making the password requirement. Working on ally dashboard and resources page
+    - Zeeshan: Pushed a bug fix for delete user. Working on making the password requirement. Working on ally dashboard
 - To-Do by Next Scrum Meeting
     - Nam: Working on user verification feature
     - Asad: Continue working on edit ally feature
