@@ -52,6 +52,7 @@ Went over product backlog. Asked about blockers and I told them that we were hav
 ### Meeting 2 - Elias, Brinda S. - 
 Showed Brinda questionnaire feature, and she told me to get rid of gpa, and instead add a information disclosure. Asked about calendar feature and if students would be able to sign up for events using it.
 ### Meeting 3 - Elias, Brinda S. - 
+Showed features and went over some stuff that we added since our last check-in. Really wanted to see the science alliance logo in the app, and suggested I meet Laura about the UI/ interface.
 ### Meeting 4 - Elias, Brinda S. - 
 ### Meeting 5 - Elias, Brinda S. - 
 ### Meeting 6 - Elias, Brinda S. -
