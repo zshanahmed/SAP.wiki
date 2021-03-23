@@ -12,3 +12,15 @@
 Sendgrid can only send emails on behalf of **verified** senders. Make sure that the `from_email=` field has one of the below addresses
 - team1sep@hotmail.com
 - iba@uiowa.edu 
+
+### Issue you might face for higher version of Python
+This issue might appear for latest versions of python if you run ```python send_email_sample.py```
+```
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1049)>
+```
+
+### Solution
+**If you are using Mac OS**
+1. Go to Applications
+2. Go to Python folder
+3. Click on Install Certificates.command 
