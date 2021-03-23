@@ -1,3 +1,25 @@
+# 2021-03-23 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about presentation and progress
+- Work Completed
+    - Nam: Working User signup verification
+    - Asad: Worked on edit ally feature
+    - Elias: Fixed the conflicts and made a PR from sandbox to master. Working on upload feature.
+    - Santhosh: Completed created event and made a PR
+    - Zeeshan: Finished working on ally dashboard
+- To-Do by Next Scrum Meeting
+    - Nam: Will continue working on user verification feature
+    - Asad: Will work on filter feature on dashboard
+    - Elias: Will work on upload feature
+    - Santhosh: Work on having sendgrid api key in environment in github and azure
+    - Zeeshan: Help issue with upload csv faced by Elias
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-24
+
+
 # 2021-03-19 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
@@ -12,7 +34,7 @@
     - Nam: Working on user verification feature
     - Asad: Continue working on edit ally feature
     - Elias: Will work on upload feature
-    - Santhosh: Work on presentation and adding wiki page explaining which parts of the code are not covered
+    - Santhosh: Work on create event feature
     - Zeeshan: Continue working on ally dashboard feature
 - Team Tasks:
     - N/A
