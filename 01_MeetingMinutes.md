@@ -3,7 +3,7 @@
 - Agenda:
     - Discuss about presentation and progress
 - Work Completed
-    - Nam: Working User signup verification
+    - Nam: Working on user signup verification
     - Asad: Worked on edit ally feature
     - Elias: Fixed the conflicts and made a PR from sandbox to master. Working on upload feature.
     - Santhosh: Completed created event and made a PR
