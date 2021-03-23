@@ -1,7 +1,10 @@
 <!-- zoom meetings outside of mentoring time -->
 ## Zoom meetings
+### Meeting with Laura - Elias, Laura K. - 03/23/21
+Spoke with Laura about the features we had implemented currently, and about what we planned on implementing. Some of the feedback I received was the following: Add disabled to the Student categories model, and add a checkbox for the 3 signup forms that include it.; for the filter, include a textbox and the ability to match records by major, make the stem area of research a series of checkboxes, Include the student categories as a filter - again as a checkbox.; add interested in being mentored to the sign-up page for undergraduates. For the upload feature she would like a file counting the records that were not added returned as a 'error log.' From her reaction to the cost, I would say we have the go-ahead to go 'crazy' with SendGrid as long as we keep it in the ~50,000emails/day range ($15/month)
+
 ### Another meeting with Laura - Elias, Laura K. - 02/25/21
-Spoke with Laura about the program, showed her webpage. She brought up the possibility of using a seperate server to store data.
+Spoke with Laura about the program, showed her webpage. She brought up the possibility of using a separate server to store data.
 
 ### Office hours meetup - Elias, Laura K. - 02/04/21
 Talked more about the product and what it would be used for. Turns out, IBA plans on using this partly as a way to recruit people for internships. If we could make a good system to help target people who are 'good candidates,' then it would add a lot of value to the application.
