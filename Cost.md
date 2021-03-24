@@ -1,3 +1,5 @@
+### Server
+
 Cost for running the server on Azure
 https://azure.microsoft.com/en-us/pricing/details/app-service/linux/
 
@@ -7,5 +9,8 @@ Cost for running postgres
 https://azure.microsoft.com/en-us/pricing/details/postgresql/server/
 
 Currently the database is configured to run on the basic plan with only 1 core. This is sufficient for the workload we anticipate to have. We will be paying 29.78 $/MONTH for this
+
+### Email Service
+Currently we are using the free plan, which allows sending 100 emails/day.
 
 
