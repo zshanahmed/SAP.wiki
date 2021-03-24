@@ -3,7 +3,7 @@
 - Agenda:
     - Discuss about progress
 - Work Completed
-    - Nam: Finished frontend for user signup verification
+    - Nam: Finished backend and frontend for signup verification feature
     - Asad: Working on filters for dashboard
     - Elias: Worked on upload feature.
     - Santhosh: Worked on having sendgrid api key in environment in github and azure
