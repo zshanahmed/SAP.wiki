@@ -24,3 +24,6 @@ urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certifica
 1. Go to Applications
 2. Go to Python folder
 3. Click on Install Certificates.command 
+
+### Note
+We are currenly using the free plan, which allows to send 100 emails per day. When this limit is reached, attempting to send emails will result in `HTTP 401 Unauthorized` error.
