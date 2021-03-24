@@ -1,7 +1,29 @@
+# 2021-03-24 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about progress
+- Work Completed
+    - Nam: Finished frontend for user signup verification
+    - Asad: Working on filters for dashboard
+    - Elias: Worked on upload feature.
+    - Santhosh: Worked on having sendgrid api key in environment in github and azure
+    - Zeeshan: Pair programmed with Elias for the upload feature and working on ally dashboard feature
+- To-Do by Next Scrum Meeting
+    - Nam: Will be working on unit testing for user verification feature
+    - Asad: Will work on filter feature for dashboard
+    - Elias: Continue working on upload feature and create PR
+    - Santhosh: Continue working on having sendgrid api key in environment in github and azure
+    - Zeeshan: Continue working on ally dashboard feature
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-25
+
+
 # 2021-03-23 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
-    - Discuss about presentation and progress
+    - Discuss about progress
 - Work Completed
     - Nam: Working on user signup verification
     - Asad: Worked on edit ally feature
@@ -13,7 +35,7 @@
     - Asad: Will work on filter feature on dashboard
     - Elias: Will work on upload feature
     - Santhosh: Work on having sendgrid api key in environment in github and azure
-    - Zeeshan: Help issue with upload csv faced by Elias
+    - Zeeshan: Help resolve the issue with upload csv feature faced by Elias
 - Team Tasks:
     - N/A
 - When is our next meeting?
@@ -23,7 +45,7 @@
 # 2021-03-19 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
-    - Discuss about presentation and progress
+    - Discuss about progress
 - Work Completed
     - Nam: Reviewed Elias's PR. Started working on User signup verification
     - Asad: Worked on edit ally feature
@@ -31,7 +53,7 @@
     - Santhosh: Working on create event screen
     - Zeeshan: Pushed a bug fix for delete user. Working on making the password requirement. Working on ally dashboard
 - To-Do by Next Scrum Meeting
-    - Nam: Working on user verification feature
+    - Nam: Work on user verification feature
     - Asad: Continue working on edit ally feature
     - Elias: Will work on upload feature
     - Santhosh: Work on create event feature
@@ -50,7 +72,7 @@
     - Nam: Pushed the bug fixes for forgot password to sandbox and master
     - Asad: Worked on edit ally feature
     - Elias: Working on download / upload csv feature
-    - Santhosh: Modifies the pipeline script to retain artifacts only for 7 days and activated a cron script to run every day and delete artifacts older than 7 days
+    - Santhosh: Modified the pipeline script to retain artifacts only for 7 days and activated a cron script to run every day and delete artifacts older than 7 days
     - Zeeshan: Working on ally dashboard
 - To-Do by Next Scrum Meeting
     - Nam: Will be working on adding some content to mid term presentation
