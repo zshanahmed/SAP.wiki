@@ -19,7 +19,7 @@ This issue might appear for latest versions of python if you run ```python send_
 urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1049)>
 ```
 
-### Solution
+*Solution*
 **If you are using Mac OS**
 1. Go to Applications
 2. Go to Python folder
