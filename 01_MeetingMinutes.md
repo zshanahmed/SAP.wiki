@@ -1,3 +1,25 @@
+# 2021-03-25 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about progress
+- Work Completed
+    - Nam: Finished backend and frontend for signup verification feature
+    - Asad: Working on filters for dashboard
+    - Elias: Completed upload feature
+    - Santhosh: Completed working on having sendgrid api key in environment in github and azure and created PR for it
+    - Zeeshan: Working on a bug (user is_active field)
+- To-Do by Next Scrum Meeting
+    - Nam: Will be working on unit testing for user verification feature
+    - Asad: Will work on filter feature for dashboard
+    - Elias: Continue working on upload feature and create PR
+    - Santhosh: Will work on upload images to azure feature
+    - Zeeshan: will continue working on fixing the bug (user is_active field)
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-26
+
+### 
 # 2021-03-24 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
