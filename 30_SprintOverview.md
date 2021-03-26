@@ -35,7 +35,9 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/SendEmail_Sprint3.png?token=AQXGL4E7DAG3UEKA2LA5ODTAM6EWY)
 
 ## Feature examples
+### Example of uploading users and setting random password for each one, downloading the password and user information in xlsx spreadsheet
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Errors_uploading.png?token=AQXGL4BS2Z7EYKVYUWCY35LAM6GSC)
+### Example of failure log describing what caused users not to be uploaded
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/UploadFeature_randomPasswords.png?token=AQXGL4DS75KZIZOQ5EGWBZ3AM6GWQ)
 ![]()
 
