@@ -49,6 +49,9 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ### Filters and download/upload buttons
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/NewFilters_Upload%20and%20Download.png?token=AQXGL4HHOB2VRNSOSSRC3KDAM6IQO)
 
+### Ally Dashboard
+![Ally Dashboard](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/documentation/images/Ally_Dashboard.png)
+
 ### Create Events Page
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Create_Events.png?token=AQXGL4AWAYI67EXRUACCDNTAM6IRO)
 
