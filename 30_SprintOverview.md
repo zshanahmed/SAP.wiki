@@ -14,9 +14,20 @@ UI Lead: Nam Le
 ## Team Capacity
 We believe our team's capacity for Sprint 3 is 40-45 Story Points
 
+## Burndown Chart Sprint 3
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Burndown_Sprint3.png?token=AQXGL4FRYYOLBGVWYFVALO3AM6EI4)
+
 ## Resources Needed
 - SendGrid
 - pandas
+
+## Example Code
+
+### Pandas to cleanup user inputted data
+![]()
+
+### Sendgrid email function
+![]()
 
 ## Meeting Minutes
 
