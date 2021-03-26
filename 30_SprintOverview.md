@@ -34,6 +34,11 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ### Sendgrid email function
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/SendEmail_Sprint3.png?token=AQXGL4E7DAG3UEKA2LA5ODTAM6EWY)
 
+## Feature examples
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Errors_uploading.png?token=AQXGL4BS2Z7EYKVYUWCY35LAM6GSC)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/UploadFeature_randomPasswords.png?token=AQXGL4DS75KZIZOQ5EGWBZ3AM6GWQ)
+![]()
+
 ## Meeting Minutes
 
 [2021-03-27 Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint3_Retrospective)
