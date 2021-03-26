@@ -20,14 +20,14 @@ We believe our team's capacity for Sprint 3 is 40-45 Story Points
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/CodeCoverage_Sprint3.png?token=AQXGL4CRQGATY4MPGWLCEP3AM6ENI)
 ### What was missing
 Some of the functionality within the UploadAllies class in views.py were not hit because you would need seperate files to test each error. We are currently working to exclude those lines because our independent testing revealed that they are working as intended.
-
+## Feature Testing
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Feature_testing.png?token=AQXGL4FBOPLQJZYLJMGURPDAM6HQO)
 
 ## Resources Needed
 - SendGrid
 - pandas
 
 ## Example Code
-
 ### Pandas to cleanup user inputted data
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Pandas_Example.png?token=AQXGL4DX77YKE26KLNIE65LAM6EVM)
 
@@ -39,7 +39,8 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Errors_uploading.png?token=AQXGL4BS2Z7EYKVYUWCY35LAM6GSC)
 ### Example of failure log describing what caused users not to be uploaded
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/UploadFeature_randomPasswords.png?token=AQXGL4DS75KZIZOQ5EGWBZ3AM6GWQ)
-![]()
+### Example of a verification email being sent to verify user is part of University of Iowa
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Verify_example.png?token=AQXGL4DGPBPQ2YPAZS73NJ3AM6HSC)
 
 ## Meeting Minutes
 
