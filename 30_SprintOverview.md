@@ -15,12 +15,9 @@ UI Lead: Nam Le
 We believe our team's capacity for Sprint 3 is 40-45 Story Points
 
 ## Resources Needed
-- University of Iowa SSO.
-- 
+- SendGrid
+- pandas
 
 ## Meeting Minutes
-[YYYY-MM-DD Sprint 2 Kickoff Meeting]()
 
-[YYYY-MM-DD Scrum Meeting]()
-
-[YYYY-MM-DD Sprint Retrospective]()
+[2021-03-27 Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint3_Retrospective)
