@@ -18,7 +18,7 @@ We believe our team's capacity for Sprint 3 is 40-45 Story Points
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Burndown_Sprint3.png?token=AQXGL4FRYYOLBGVWYFVALO3AM6EI4)
 ## Code Coverage Sprint 3
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/CodeCoverage_Sprint3.png?token=AQXGL4CRQGATY4MPGWLCEP3AM6ENI)
-### What was missing
+## What was missing
 Some of the functionality within the UploadAllies class in views.py were not hit because you would need seperate files to test each error. We are currently working to exclude those lines because our independent testing revealed that they are working as intended.
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Why_Coverage_Low.png?token=AQXGL4ECMP22LFAX5MMTKV3AM6JGO)
 ## Feature Testing
