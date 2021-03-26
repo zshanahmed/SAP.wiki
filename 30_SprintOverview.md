@@ -35,12 +35,21 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/SendEmail_Sprint3.png?token=AQXGL4E7DAG3UEKA2LA5ODTAM6EWY)
 
 ## Feature examples
+### Example of downloading the allies data and user information for safekeeping
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Download_Allies.png?token=AQXGL4BPJWF66A4SHTFTKRDAM6IPU)
 ### Example of uploading users and setting random password for each one, downloading the password and user information in xlsx spreadsheet
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Errors_uploading.png?token=AQXGL4BS2Z7EYKVYUWCY35LAM6GSC)
 ### Example of failure log describing what caused users not to be uploaded
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/UploadFeature_randomPasswords.png?token=AQXGL4DS75KZIZOQ5EGWBZ3AM6GWQ)
 ### Example of a verification email being sent to verify user is part of University of Iowa
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Verify_example.png?token=AQXGL4DGPBPQ2YPAZS73NJ3AM6HSC)
+
+## MVP
+### Filters and download/upload buttons
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/NewFilters_Upload%20and%20Download.png?token=AQXGL4HHOB2VRNSOSSRC3KDAM6IQO)
+
+### Create Events Page
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Create_Events.png?token=AQXGL4AWAYI67EXRUACCDNTAM6IRO)
 
 ## Meeting Minutes
 
