@@ -1,3 +1,24 @@
+# 2021-03-26 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss about progress
+- Work Completed
+    - Nam: Completed unit testing for user verification feature and created PR
+    - Asad: Completed filters for dashboard
+    - Elias: Completed upload feature
+    - Santhosh: Working on upload files to azure feature
+    - Zeeshan: Fixed on a bug (user is_active field)
+- To-Do by Next Scrum Meeting
+    - Nam: Will discuss about next sprint and current sprint retro
+    - Asad: Will discuss about next sprint and current sprint retro
+    - Elias: Will discuss about next sprint and current sprint retro
+    - Santhosh: Will discuss about next sprint and current sprint retro
+    - Zeeshan: Will discuss about next sprint and current sprint retro
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-27
+
 # 2021-03-25 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
