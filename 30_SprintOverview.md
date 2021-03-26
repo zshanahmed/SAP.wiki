@@ -58,4 +58,4 @@ Some of the functionality within the UploadAllies class in views.py were not hit
 ## Meeting Minutes
 
 - [2021-03-27 Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint3_Retrospective)
-- [2021-03-15 - 2021-03-26](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
+- [2021-03-15 - 2021-03-26 Meeting Minutes](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
