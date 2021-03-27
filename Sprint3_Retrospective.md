@@ -15,7 +15,7 @@
 
 # What we will start doing
 - Elias: Hopefully everyone will start making functional tests.
-- Nam: 
+- Nam: Using different SendGrid keys for development and production.
 - Santhosh: Start writing tests before writing actual code
 - Asad: Writing unit and acceptance tests before the feature implementation
 - Zeeshan:
