@@ -16,5 +16,5 @@ We believe our team's capacity for Sprint 4 is ...
 
 ## Meeting Minutes
 
-[2021-03-27 Sprint 2 Kickoff Meeting]()
+[2021-03-27 Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
 
