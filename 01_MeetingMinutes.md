@@ -1,3 +1,16 @@
+# 2021-03-27 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss Sprint retrospective and next sprint planning
+- Work Completed
+    - Added new issues and assigned user stories for each team member.
+- To-Do by Next Scrum Meeting
+    - Each member will start working on their assigned tasks
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-30
+
 # 2021-03-26 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
