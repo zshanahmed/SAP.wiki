@@ -1,8 +1,11 @@
 # Sprint 4 Overview
-In this sprint, we will be ...
+In this sprint, we will be focusing on feature testing. The features we will implement will be..
 
-Product Owner: 
-Scrum Master: 
+Product Owner: Elias Shaeffer
+Scrum Master: Nam Le
+Scribe: Mahmood Asad
+Functional Testing Goat: Zeshan Ahmed
+UI Lead: Santhosh
 
 ## Team Capacity
 We believe our team's capacity for Sprint 4 is ...
@@ -13,8 +16,5 @@ We believe our team's capacity for Sprint 4 is ...
 
 ## Meeting Minutes
 
-[YYYY-MM-DD Sprint 2 Kickoff Meeting]()
+[2021-03-27 Sprint 2 Kickoff Meeting]()
 
-[YYYY-MM-DD Scrum Meeting]()
-
-[YYYY-MM-DD Sprint Retrospective]()
