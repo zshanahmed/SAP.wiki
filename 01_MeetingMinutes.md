@@ -15,7 +15,7 @@
     - Santhosh: Apply Linters for python
     - Zeeshan: Continue working on Ally Update Profile feature
 - Team Tasks:
-    - N/A
+    - Prepare slides for product presentation.
 - When is our next meeting?
     - 2021-03-31
 
