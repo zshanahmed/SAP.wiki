@@ -1,3 +1,24 @@
+# 2021-03-30 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss Sprint retrospective and next sprint planning
+- Work Completed
+    - Nam: Signup feature. Multiple session handling
+    - Asad: Started working on remaining filters
+    - Elias: Added new fields and created new PR with new migration
+    - Santhosh: Updating Sengrid key on the production server. worked with team2 for database firewall
+    - Zeeshan: Started working on Ally Update Profile feature
+- To-Do by Next Scrum Meeting
+    - Nam: Update model for reset password
+    - Asad: Contiue working on remaining filters. Frontend for filters too.
+    - Elias: Ally edit profile feature and add stuff like status etc.
+    - Santhosh: Apply Linters for python
+    - Zeeshan: Continue working on Ally Update Profile feature
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-03-31
+
 # 2021-03-27 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
