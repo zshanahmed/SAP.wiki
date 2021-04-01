@@ -52,10 +52,11 @@ Meeting with Brinda Shetty and Laura Kowalski-Bliss. Discussed Idea for project 
 ## IBA capstone Mentoring
 ### Meeting 1 - Elias, Brinda S. - 02/17/21
 Went over product backlog. Asked about blockers and I told them that we were having issues with retrieving data on students.
-### Meeting 2 - Elias, Brinda S. - 
+### Meeting 2 - Elias, Brinda S. - 3/03/21
 Showed Brinda questionnaire feature, and she told me to get rid of gpa, and instead add a information disclosure. Asked about calendar feature and if students would be able to sign up for events using it.
-### Meeting 3 - Elias, Brinda S. - 
+### Meeting 3 - Elias, Brinda S. - 3/17/21
 Showed features and went over some stuff that we added since our last check-in. Really wanted to see the science alliance logo in the app, and suggested I meet Laura about the UI/ interface.
-### Meeting 4 - Elias, Brinda S. - 
+### Meeting 4 - Elias, Brinda S., Laura K. - 03/31/21
+Really liked the feature set we are rolling out. Mentioned how it was good that we were thinking ahead. Had some changes -- Wanted to change some labels on the front end (Staff,Undergrad, and Grad should be come Staff/Post-Doc, Undergraduate, and Graduate) on sign up page. Also let me know that the forms should be the same for staff, grad, faculty. They noticed a typo when I was doing my demo for them on ally dashboard resources page.
 ### Meeting 5 - Elias, Brinda S. - 
 ### Meeting 6 - Elias, Brinda S. -
