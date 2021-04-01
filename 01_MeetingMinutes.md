@@ -4,13 +4,13 @@
     - Discuss Sprint retrospective and next sprint planning
 - Work Completed
     - Nam: Added details to slides for presentation
-    - Asad: TBD
+    - Asad: Worked on the backend for filters
     - Elias: Working on edit ally feature
     - Santhosh: Python linters and refactoring files
     - Zeeshan: TBD
 - To-Do by Next Scrum Meeting
     - Nam: Work on event sign up
-    - Asad: TBD
+    - Asad: Write tests for features
     - Elias: Will continue working edit ally feature
     - Santhosh: Refactor test and view files
     - Zeeshan: TBD
