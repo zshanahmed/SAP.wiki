@@ -1,3 +1,25 @@
+# 2021-01-04 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - Discuss Sprint retrospective and next sprint planning
+- Work Completed
+    - Nam: Added details to slides for presentation
+    - Asad: TBD
+    - Elias: Working on edit ally feature
+    - Santhosh: Python linters and refactoring files
+    - Zeeshan: TBD
+- To-Do by Next Scrum Meeting
+    - Nam: Work on event sign up
+    - Asad: TBD
+    - Elias: Will continue working edit ally feature
+    - Santhosh: Refactor test and view files
+    - Zeeshan: TBD
+- Team Tasks:
+    - Prepare slides for product presentation.
+- When is our next meeting?
+    - 2021-04-02
+
+
 # 2021-03-31 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
