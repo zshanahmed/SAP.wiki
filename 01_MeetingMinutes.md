@@ -1,3 +1,24 @@
+# 2021-04-06 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - SCRUM Meeting
+- Work Completed
+    - Nam: Modify event model
+    - Asad: Created database for announcement board.
+    - Elias: Worked on edit ally profile
+    - Santhosh: Completed python linters feature
+    - Zeeshan: Used calendar library for frontend
+- To-Do by Next Scrum Meeting
+    - Nam: Working on event creation view
+    - Asad: Create frontend for admin to create announcements
+    - Elias: Work on analytics feature
+    - Santhosh: Uploading events from outlook calendar
+    - Zeeshan: Integrate calendar plugin with our events model
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-04-07
+
 # 2021-04-02 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
