@@ -1,3 +1,24 @@
+# 2021-04-07 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - SCRUM Meeting
+- Work Completed
+    - Nam: Updated event model
+    - Asad: N/A
+    - Elias: Integrated dummy graphs for analytics page
+    - Santhosh: 
+    - Zeeshan: Integrated events model with calendar
+- To-Do by Next Scrum Meeting
+    - Nam: Fix create event view and add tests. Get signup and forgot pass view to be protected.
+    - Asad: Create frontend for admin to create announcements
+    - Elias: Get the original data to populate graphs in analytics page
+    - Santhosh: 
+    - Zeeshan: Show the events slot inside calendar view
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-04-08
+
 # 2021-04-06 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
