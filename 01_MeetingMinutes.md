@@ -1,3 +1,24 @@
+# 2021-04-08 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - SCRUM Meeting
+- Work Completed
+    - Nam: Created PR for fixing forgot password and signup pages restrictions
+    - Asad: Completed announcement creation
+    - Elias: Completed bar graph for student categories
+    - Santhosh: Looked at Upload existing event card from outlook
+    - Zeeshan: Completed showing events on the calendar
+- To-Do by Next Scrum Meeting
+    - Nam: Update event model to add two new fields and finish signup for the event
+    - Asad: Work on viewing announcements 
+    - Elias: Work on graph for mentors and mentee
+    - Santhosh: Add student year to create event and add linters to CI/CD pipeline
+    - Zeeshan: Work on showing event details in modal
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-04-09
+
 # 2021-04-07 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
@@ -6,13 +27,13 @@
     - Nam: Updated event model
     - Asad: N/A
     - Elias: Integrated dummy graphs for analytics page
-    - Santhosh: 
+    - Santhosh: N/A
     - Zeeshan: Integrated events model with calendar
 - To-Do by Next Scrum Meeting
     - Nam: Fix create event view and add tests. Get signup and forgot pass view to be protected.
     - Asad: Create frontend for admin to create announcements
-    - Elias: Get the original data to populate graphs in analytics page
-    - Santhosh: 
+    - Elias: Get the original data to populate graphs on the analytics page
+    - Santhosh: Looking at Upload existing event card from outlook
     - Zeeshan: Show the events slot inside calendar view
 - Team Tasks:
     - N/A
