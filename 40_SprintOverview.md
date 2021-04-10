@@ -45,6 +45,7 @@ Notice that the email is greyed out - that is because it would defeat the purpos
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/New_Event_filters.png?token=AQXGL4EIALZZRXCYQACYKF3API34E)
 ### Created a dynamically generated analytics page with charts displaying students per category, per class, and how many of each user type signed up per year for the last 10 years:
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Analytics.png?token=AQXGL4APW4TWN25GKYJYROTAPI3YS)
+### Hovering over areas in Chart shows more information
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Chart_with_Hover.png?token=AQXGL4CNZ2WC34DWRD2IH3LAPI7NM)
 ### Finally we implemented pylint so that we can integrate it into our CI/CD pipeline to improve our code quality
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Linters.png?token=AQXGL4CWYN2WW7D5WTT35A3API33E)
