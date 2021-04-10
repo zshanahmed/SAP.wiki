@@ -1,3 +1,20 @@
+# 2021-04-09 MS Teams
+## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
+- Agenda:
+    - SCRUM Meeting
+- Work Completed
+    - Nam: Updated event models and signup view
+    - Asad: Completed announcement feature
+    - Elias: Completed analytics feature
+    - Santhosh: Updated create event with student year
+    - Zeeshan: Completed calendar event with details being shown
+- To-Do by Next Scrum Meeting
+    - Meet for sprint retrospective
+- Team Tasks:
+    - N/A
+- When is our next meeting?
+    - 2021-04-10
+
 # 2021-04-08 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
