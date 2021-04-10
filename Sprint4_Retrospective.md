@@ -1,20 +1,20 @@
 ## Sprint 3 Retrospective
 # What worked in this sprint
-- Elias:
+- Elias: We Completed a lot of features. I especially like the calendar feature. Customer was able to provide useful feedback
 - Nam:
 - Santhosh:
 - Asad:
 - Zeeshan:
 
 # What did not work in this sprint
-- Elias:
+- Elias: Lack of feature testing yet again. This time there was really no good excuse as to why it was not included for the features
 - Nam:
 - Santhosh:
 - Asad:
 - Zeeshan:
 
 # What we will start doing
-- Elias:
+- Elias: Please write feature tests (myself included.)
 - Nam:
 - Santhosh:
 - Asad:
