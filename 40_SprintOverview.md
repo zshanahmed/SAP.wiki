@@ -39,8 +39,14 @@ Notice that the email is greyed out - that is because it would defeat the purpos
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Calendar.png?token=AQXGL4FT7TQNGUIB2PDKAJTAPI3ZW)
 ### Pop-up when an event is selected. We plan on implementing The edit and delete event in a future sprint
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Event_Popup.png?token=AQXGL4D7HK5ZVEGFI2ICOTLAPI6JW)
-### Ally pop-up, we again plan on implementing this later
+### Ally pop-up, we plan on implementing the sign-up button later so admins can track who attended what event.
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Ally_Sign-up_Calendar.png?token=AQXGL4DDIXUMC44SA5WFWZDAPI6BS)
+### New Filters added to create event for the year of student
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/New_Event_filters.png?token=AQXGL4EIALZZRXCYQACYKF3API34E)
+### Created a dynamically generated analytics page with charts displaying students per category, per class, and how many of each user type signed up per year for the last 10 years:
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Analytics.png?token=AQXGL4APW4TWN25GKYJYROTAPI3YS)
+### Finally we implemented pylint so that we can integrate it into our CI/CD pipeline to improve our code quality
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Linters.png?token=AQXGL4CWYN2WW7D5WTT35A3API33E)
 
 ## Meeting Minutes
 
