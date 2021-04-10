@@ -53,5 +53,5 @@ Notice that the email is greyed out - that is because it would defeat the purpos
 ## Meeting Minutes
 
 - [2021-03-27 Sprint 4 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
-- [2021-04-09 Sprint 4 Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint4_Retrospective)
+- [2021-04-10 Sprint 4 Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint4_Retrospective)
 
