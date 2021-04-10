@@ -8,13 +8,14 @@ Functional Testing Goat: Zeshan Ahmed
 UI Lead: Santhosh
 
 ## Team Capacity
-We believe our team's capacity for Sprint 4 is ...
+We believe our team's capacity for Sprint 4 is 62 Story Points
 
 ## Resources Needed
-- 
-- 
+- pylint
+- Outside jquery for calendar
 
 ## Meeting Minutes
 
-[2021-03-27 Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
+[2021-03-27 Sprint 4 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
+[2021-04-09 Sprint 4 Retrospective](blah)
 
