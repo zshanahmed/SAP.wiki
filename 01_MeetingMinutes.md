@@ -1,3 +1,17 @@
+# 2021-04-10 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Sprint Retro and planning user stories for Sprint 5
+- Work Completed
+    - All: Assigned user stories to each group member
+    - Discussed and added new user stories to the board
+    - Completed Sprint retrospective
+- To-Do by Next Scrum Meeting
+    - Start with the stories assigned to each group member
+- Team Tasks:
+- When is our next meeting?
+    - 2021-04-13
+
 # 2021-04-09 MS Teams
 ## Participation by: Elias, Nam, Asad, Santhosh, Zeeshan
 - Agenda:
