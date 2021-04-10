@@ -1,16 +1,19 @@
 # Sprint 5 Overview
-In this sprint, we will ...
+In this sprint, we will be focusing on events feature, improvising signup and UI and making changes to existing features as per the customer needs
 
-Product Owner: 
-
-Scrum Master: 
+Product Owner: Elias Shaeffer
+Scrum Master: Asad
+Scribe: Nam
+Functional Testing Goat: Santhosh
+UI Lead: Zeeshan
 
 ## Team Capacity
-We believe our team's capacity for Sprint 5 ...
+We believe our team's capacity for Sprint 4 is 69 Story Points
 
 ## Resources Needed
-- 
-- 
+- AWS s3/ Azure blob
+- Background service to send email- celery, rabbitmq (kafka)
+- linters
 
 ## Meeting Minutes
 
