@@ -14,6 +14,10 @@ We believe our team's capacity for Sprint 4 is 62 Story Points
 - pylint
 - Outside jquery for calendar
 
+## Burndown Chart
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Burndown_Sprint4.png?token=AQXGL4HMDU4INFNJP3CKF33API3ZG)
+As you can see, many features were left at the end to complete/merge, but we managed to get it all done. There was an issue with one story that prevented its completion. We were unable to download the outlook calendar events as a csv so couldn't parse one. Therefore the 'Upload Existing Event' issue was impossible to complete.
+
 ## Meeting Minutes
 
 [2021-03-27 Sprint 4 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
