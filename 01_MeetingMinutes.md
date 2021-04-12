@@ -1,3 +1,23 @@
+# 2021-04-12 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Discussed team progress 
+- Work Completed
+    - Nam: reviewed some current active issues
+    - Elias: code quality with Linter
+    - Zeeshan: working on delete event feature
+    - Santhosh: linting views.py
+    - Asad: announcement feature
+- To-Do by Next Scrum Meeting
+    - Nam: work on new default Home view
+    - Elias: will work sign up view
+    - Santhosh: upload images on Azure
+    - Zeeshan: continue working on delete event feature
+    - Asad: standardizing the announcement feature
+- Team Tasks:
+- When is our next meeting?
+    - 2021-04-13
+
 # 2021-04-10 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
