@@ -1,3 +1,23 @@
+# 2021-04-14 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
+- Work Completed
+    - Nam: worked on default homepage
+    - Elias: refactored sign-up page
+    - Zeeshan: finished delete event feature
+    - Santhosh: looked at PR#215 and approved, looked at s3 Azure
+    - Asad: wrote tests for announcement feature
+- To-Do by Next Scrum Meeting
+    - Nam: finish default home view
+    - Elias: keep refactoring sign-up page and fixing failing tests
+    - Santhosh: start working on upload images
+    - Zeeshan: work event feature
+    - Asad: UI glitch for announcement button, finish tests for announcement feature
+- Team Tasks:
+- When is our next meeting?
+    - 2021-04-13
+
 # 2021-04-12 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
