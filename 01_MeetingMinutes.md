@@ -1,4 +1,25 @@
-# 2021-04-14 MS Teams
+# 2021-04-15 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
+- Work Completed
+    - Nam: finished better homepage view feature, created PR#221
+    - Elias: finished sign-up, linter, fixed issue with logo, met with Laura, worked on better ally editing
+    - Zeeshan: started to work on edit event feature
+    - Santhosh: nearly finished with upload image to Azure s3
+    - Asad: PR#220 for announcement feature
+- To-Do by Next Scrum Meeting
+    - Nam: fix linter issue with PR#221, work on sign up for event
+    - Elias: continue to work on even better ally editing feature
+    - Santhosh: continue to work on upload image to Azure s3
+    - Zeeshan: continue to work on edit event feature
+    - Asad: add Science Alliance Logo
+- Team Tasks:
+    - Prepare presentation for performance review
+- When is our next meeting?
+    - 2021-04-16
+
+# 2021-04-13 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discuss team progress 
@@ -16,7 +37,7 @@
     - Asad: UI glitch for announcement button, finish tests for announcement feature
 - Team Tasks:
 - When is our next meeting?
-    - 2021-04-13
+    - 2021-04-15
 
 # 2021-04-12 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
