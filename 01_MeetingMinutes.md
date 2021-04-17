@@ -2,6 +2,30 @@
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
     - Discuss team progress 
+    - Discuss upcoming performance presentation.
+    - Outline of the presentation
+    - Who will present which slides
+- Work Completed
+    - Nam: worked on event sign up feature
+    - Elias: worked on edit all profile feature
+    - Zeeshan: worked on edit event feature
+    - Santhosh: worked on upload images feature
+    - Asad: worked on local time zone of announcement feature
+- To-Do by Next Scrum Meeting
+    - Nam: finish sign up event feature and create PR
+    - Elias: will work on update ally feature
+    - Santhosh: finish unit tests and upload images to Azure
+    - Zeeshan: finish edit event feature
+    - Asad: work on the logo 
+- Team Tasks:
+    - Prepare presentation for performance review
+- When is our next meeting?
+    - 2021-04-20
+
+# 2021-04-15 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
 - Work Completed
     - Nam: finished better homepage view feature, created PR#221
     - Elias: finished sign-up, linter, fixed issue with logo, met with Laura, worked on better ally editing
