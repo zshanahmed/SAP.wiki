@@ -1,3 +1,27 @@
+# 2021-04-20 MS Teams
+## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
+    - Discuss upcoming performance presentation.
+    - Practice presenting the performance review
+    - Review bugs on production site
+- Work Completed
+    - Nam: worked on protecting sign-up and forgot password features and sign-up for event feature; created PR #231 and #232; reported bugs on production site related to allies view
+    - Elias: created PR #238; worked on a bug of editing allies feature on production site; fixed a bug related to allies view and editing; worked on notification feature
+    - Zeeshan: worked on editing event, improved create event feature
+    - Santhosh: finished uploading to Azure, created and merged PR #223
+    - Asad: looked at and prepared for the next presentation
+- To-Do by Next Scrum Meeting
+    - Nam: finish preparing for performance review presentation
+    - Elias: work on notification feature
+    - Santhosh: worked on the presentation
+    - Zeeshan: worked on editing event, write tests for the feature
+    - Asad: worked on the logo feature
+- Team Tasks:
+    - Prepare presentation for performance review
+- When is our next meeting?
+    - 2021-04-21
+
 # 2021-04-19 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
