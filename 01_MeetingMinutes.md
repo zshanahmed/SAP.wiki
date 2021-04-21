@@ -1,3 +1,24 @@
+# 2021-04-21 MS Teams
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
+- Work Completed
+    - All: present review presentation
+    - Elias: worked on notification system, had a meeting with customer
+    - Zeeshan: done with edit event feature, will create a PR
+    - Santhosh: worked on presentation
+    - Asad: worked on logo feature
+    - Nam: prepared for presentation
+- To-Do by Next Scrum Meeting
+    - Elias: worked on notification system, had a meeting with customer
+    - Zeeshan: done with edit event feature, will create corresponding  PR
+    - Asad: will complete logo feature and create corresponding PR
+    - Santhosh: will look into adding exception for linter
+- Team Tasks:
+    - Work on wiki pages
+- When is our next meeting?
+    - 2021-04-22
+
 # 2021-04-20 MS Teams
 ## Participation by: Santhosh, Elias, Nam, Zeeshan, Asad
 - Agenda:
