@@ -1,3 +1,22 @@
+# 2021-04-22 MS Teams
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+    - Discuss team progress 
+- Work Completed
+    - Asad: created PR #242 for logo feature, finish all sprint's tasks
+    - Nam: finish all sprint's tasks
+- To-Do by Next Scrum Meeting
+    - Elias: work on notification feature, give presentation to IBA guys tomorrow
+    - Zeeshan: will fix invite all bug, continue to work on edit event
+    - Asad: will look into how to improve side bar
+    - Santhosh: will finish improving the linter score
+- Team Tasks:
+    - Work on wiki pages
+- Note:
+    - Nam is working on his PhD exam this week
+- When is our next meeting?
+    - 2021-04-23
+
 # 2021-04-21 MS Teams
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
