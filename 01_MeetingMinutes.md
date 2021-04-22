@@ -12,8 +12,6 @@
     - Santhosh: will finish improving the linter score
 - Team Tasks:
     - Work on wiki pages
-- Note:
-    - Nam is working on his PhD exam this week
 - When is our next meeting?
     - 2021-04-23
 
