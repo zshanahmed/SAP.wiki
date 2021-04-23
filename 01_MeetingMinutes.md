@@ -1,3 +1,23 @@
+# 2021-04-23 MS Teams
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+
+- Agenda:
+    - Discuss team progress 
+
+- Work Completed
+    - Asad: Improved the color contrast for UI on website and made a PR #246 for it 
+    - Nam: finish all sprint's tasks
+    - Santhosh: Finished fixing the code quality #245
+    - Elias: Fixed a bug and created a PR #244
+    - Zeeshan: Working on edit event feature
+
+- To-Do by Next Scrum Meeting
+   - Have a look at the Zenhub board and decide which stories to work on
+
+- When is our next meeting?
+    - 2021-04-24
+
+
 # 2021-04-22 MS Teams
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
