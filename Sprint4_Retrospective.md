@@ -1,4 +1,4 @@
-## Sprint 3 Retrospective
+## Sprint 4 Retrospective
 # What worked in this sprint
 - Elias: We Completed a lot of features. I especially like the calendar feature. Customer was able to provide useful feedback
 - Nam: Good event frontend 
