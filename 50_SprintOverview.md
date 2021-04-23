@@ -49,6 +49,10 @@ Edit, delete for admin added to calendar feature. Sign-up/not-attending buttons 
 ### Improved Time for Announcements
 Announcements are now saved in central standard time and show differently depending on browser time.
 
+### Added linters to the CI/CD pipeline
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/linters_in_Pipeline.png?token=AQXGL4F73RDQXKJA4XMB2XLARSMES)
+Ensures we are writing quality code, and only quality code gets pushed to master.
+
 
 ## Meeting Minutes
 - [4/12/21-4/23/21](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
