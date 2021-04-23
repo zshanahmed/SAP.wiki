@@ -16,4 +16,4 @@ We believe our team's capacity for Sprint 4 is 69 Story Points
 - linters
 
 ## Meeting Minutes
-
+- [4/12/21-4/23/21](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
