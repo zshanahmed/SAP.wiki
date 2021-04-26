@@ -4,7 +4,7 @@
 
 ## Test-Driven Development with Python 
 
-## ISBN: 9781449364823 & 9781430258094
+## ISBN: 9781449364823
 ## Impact
 The main impact would be framing the things I learned in SELT in a python-specific context. It focuses **heavily** on tdd, and will help reinforce it. It also will serve as a javascript reference/ tutorial. It Also goes over selenium which will be the webdriver for pytest-bdd. 
 
