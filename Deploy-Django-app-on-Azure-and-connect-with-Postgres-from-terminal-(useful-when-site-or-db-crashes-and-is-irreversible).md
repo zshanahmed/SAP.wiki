@@ -23,7 +23,7 @@
 
 Note down the host, username and password generated in a temporary file
  
-* create azure app using the following command
+* create azure app using the following command (Before that, in the terminal, make sure you're in the 001_SEP2021 repository (GitHub repo) folder that contains the app code.)
 
 `az webapp up --resource-group DjangoPostgres-tutorial-rg --location westus2 --sku F1 --name sep-iba-team1`
 
