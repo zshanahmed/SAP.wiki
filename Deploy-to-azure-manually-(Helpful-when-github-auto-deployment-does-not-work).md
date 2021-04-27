@@ -4,13 +4,13 @@ References:
 
 
 Steps to install az cli
-- brew update && brew install azure-cli
+- Install az if not already using `brew update && brew install azure-cli`
 
 Check if az cli is installed successfully
-- az --version
+- `az --version`
 
 Login to azure account
-- az login (this will open the default browser where you will have to login with your azure creds. Once logged in close the browser tab and return to terminal)
+- `az login` (this will open the default browser where you will have to login with your azure creds. Once logged in close the browser tab and return to terminal)
 - You should see an output like on your terminal if the login was successful
 - [
   {
@@ -32,17 +32,17 @@ Login to azure account
 
 
 Clone your git repo (Don’t use the repo you use for development as might have database file, coverage reports and some credential files that are not uploaded to git for a reason)
-- cd ~/Downloads 
-- git clone _**your git repo**_
-- cd _**your git repo**_
+- `cd ~/Downloads` 
+- `git clone _**your git repo**_`
+- `cd _**your git repo**_`
 
 Create deployment credentials using the following command
-- az webapp deployment user set --user-name _**someusername**_ --password _**somepassword**_
+- `az webapp deployment user set --user-name _**someusername**_ --password _**somepassword**_`
 - This username and password need not be the same as your azure login credentials. 
 
 Retrieve the git endpoint to which you will have to push the code to by running the following command
-- az webapp deployment source config-local-git --resource-group _**your resource group**_ --name _**Your webapp name**_
-- eg: az webapp deployment source config-local-git --resource-group DjangoPostgres-tutorial-rg --name sep-iba-team1 
+- `az webapp deployment source config-local-git --resource-group _**your resource group**_ --name _**Your webapp name**_`
+- eg: `az webapp deployment source config-local-git --resource-group DjangoPostgres-tutorial-rg --name sep-iba-team1`
 
 The command will output an endpoint like this 
 {
@@ -51,7 +51,7 @@ The command will output an endpoint like this
 the username and pass are same as the one you specified in the previous step
 
 Set a new remote in git using the following url
-- git remote add azure `the url generated in the previous step`
+- git remote add azure `the url generated in the previous step` 
 
 Now push the code to azure
 - git push azure `git branch name you want to push to azure`
