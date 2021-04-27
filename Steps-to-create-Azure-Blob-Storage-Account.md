@@ -2,6 +2,8 @@ Reference:
 1. https://docs.microsoft.com/en-in/azure/storage/common/storage-account-create?tabs=azure-cli
 2. https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-configure?tabs=azure-cli
 
+Install az if not already using `brew update && brew install azure-cli`
+
 az login
 
 az group create \
