@@ -19,3 +19,7 @@ Install az if not already using brew update && brew install azure-cli
 
 **Change the name of the app in pipeline script**
 > Open the pipeline script ".github/workflows/build_and_deploy.yaml", set the WEB_APP_NAME to the name of the Azure webapp you had created (in our case it's "sep-iba-team1")
+
+**Other keys we need for the pipeline script**
+> Azure blob storage account key that you generated from here https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Steps-to-create-Azure-Blob-Storage-Account
+> Sendgrid api key that you generated from here https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Email-Integration-with-Sendgrid
