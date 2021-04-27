@@ -1,3 +1,21 @@
+# 2021-04-27
+## Participation by: Elias, Nam, Santhosh, Zeeshan
+- Agenda:
+   - Discuss team progress
+- Work Completed:
+   - Asad: N/A
+   - Santhosh: Completed setup manual and Azure Backup
+   - Nam: undo signup for event
+   - Zeeshan: Finished edit event
+   - Elias: Finished notification/delete user
+
+- Todo:
+   - Asad: N/A
+   - Santhosh: Upload profile picture
+   - Nam: undo signup for event
+   - Zeeshan: working on sign up to make the invitations to events when signed up.
+
+
 # 2021-04-23 MS Teams
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 
