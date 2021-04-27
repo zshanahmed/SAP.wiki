@@ -18,7 +18,7 @@ az storage account create \
     --kind StorageV2 \
     --allow-blob-public-access true
 
-Retrieve the storage account key as stated in the following link. Will need in the following step
+Retrieve the storage account key as stated in the following link. Will need in the following step 
 https://docs.microsoft.com/en-in/azure/storage/blobs/storage-quickstart-blobs-python#copy-your-credentials-from-the-azure-portal
 
 az storage container create \
