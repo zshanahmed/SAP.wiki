@@ -1,7 +1,7 @@
 ### Reference
 - https://azure.github.io/AppService/2020/12/11/cicd-for-python-apps.html
 
-Install az if not already using brew update && brew install azure-cli
+Install az if not already using `brew update && brew install azure-cli`
 
 **Login to Azure on the terminal using the command**
 - az login
