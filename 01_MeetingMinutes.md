@@ -1,3 +1,22 @@
+# 2021-04-28
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+- Work Completed:
+   - Asad: worked on find mentor, mentee, met with Elias to clarify some problem
+   - Santhosh: worked on uploading profile picture 
+   - Nam: worked on deregister for event
+   - Zeeshan: finished Edit event feature and created PR#253, then merged to sandbox
+   - Elias: approve PR, created PR for notification system, 
+- Todo:
+   - Asad: continue to work on find mentors, mentees
+   - Santhosh: will finish uploading profile picture 
+   - Nam: will finish deregister for event
+   - Zeeshan: working on the better sign-up and tests
+   - Elias: will meet with customer tomorrow to discuss deployment 
+- When is our next meeting?
+    - 2021-04-29
+
 # 2021-04-27
 ## Participation by: Elias, Nam, Santhosh, Zeeshan
 - Agenda:
