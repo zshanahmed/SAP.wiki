@@ -36,11 +36,11 @@ Online documentation on Azure and Pluralsight video on Azure
 - https://docs.microsoft.com/en-in/azure/storage/common/storage-account-create?tabs=azure-cli
 
 ## Describe the main focus of the resource you evaluated to improve the impactfulness of your project.
-- The main focus of the resource is to help people understand how azure app services are set up and how azure blob services work
-- How you can host application on the infrastructure provided by Azure
-- Various performance tiers that are available and the costs associated with them
-- All of these had an impact on the project because we have used Azure app services to host our web application and a good understanding on how Azure app services work and the costs associated with each configuration is extremely essential
-- We have used Azure blob storage to store the profile picture of our users. So, a solid understanding of how to programmatically upload and delete resources on Azure is extremely useful
+- The main focus of the resource is to help me understand how Azure app services is set up and how Azure blob services work
+- How I can host application on the infrastructure provided by Azure
+- Various performance (or pricing) tiers that are available
+- All the above had an impact on the project because we have used Azure app services to host our web application and a good understanding on how Azure app services work and the costs associated with each configuration is extremely essential
+- We have used Azure blob storage to store the profile pictures of our users. So, a solid understanding of how to programmatically upload and delete resources on Azure is extremely useful
 
 ## What parts of this resource did you read/watch/listen to.  Which parts did you skip.
 - I watched all the portions of the tutorial video
@@ -48,21 +48,21 @@ Online documentation on Azure and Pluralsight video on Azure
 
 ## The biggest problem in the Resource is...
 - The azure portal shown in the tutorial videos (in some parts) have been updated by Microsoft in the recent times
-- Would have been more easier to follow along if the latest version of azure dashboard was used
+- Would have been more easier to follow along if the latest version of azure dashboard was used in the tutorial
 
 ## After studying this resource, the most important things I learned was:
 - Azure App Services are IaaS (Infrastructure as a Service)
-- I understood how to host our django application on Azure app services
-- Along the way I understood how to create postgres database on Azure and configure it to work with the web app
-- Learnt how to use Azure blob services (alternative to s3 storage on aws)
-- Learnt how to programmatically create resource groups, postgres, app server and new blob storage account using azure CLI from personal computer through shell scripts
-- Learnt how to programmatically upload and delete files to/from azure blob storage 
+- I understood how to host our Django application on Azure app services
+- Along the way I understood how to create Postgres database on Azure and configure it to work with our web app
+- Learnt how to use Azure blob services
+- Learnt how to programmatically create resource groups, Postgres and app server and new blob storage account on Azure using azure CLI from personal computer via shell scripts
+- Learnt how to programmatically upload and delete files to and from azure blob storage 
 
 ## Tell whether you liked or didn't like this resource. Give three reasons for your opinion.
-- Pluralsight is extremely useful and this resource in particular has a lot of in depth information on Azure services
-- As you can see from the ratings of this course on Pluralsight, just like me, a lot of users rated this resource high
+- Pluralsight is extremely useful and this resource in particular has a lot of in depth information on Azure services and Blob storage
+- As you can see from the ratings of this course on Pluralsight, just like me, a lot of users have found this useful and rated it high
 - The pace at which the author has taught the course is one other thing I appreciate - neither too slow nor too fast
-- They have also provided us with the programs that they have used in the tutorial which was helpful
+- They have also provided us with the code that they have used in the tutorial which was helpful
 
 ***
 # First Name Last Name Team member 2
