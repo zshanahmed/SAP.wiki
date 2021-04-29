@@ -1,3 +1,19 @@
+# 2021-04-29
+## Participation by: Elias, Nam, Santosh, Zeeshan, Asad
+- Agenda:
+- Work Completed
+   - Nam: approve and merged notification pr
+   - Zeeshan: Not much work -- looked at Asad's PR.
+   - Asad: Completed find mentor/mentee 
+   - Santhosh: Worked on upload profile picture
+   - Elias: Working with Laura on project handoff.
+- Todo:
+   - Nam: making a PR undo event, and is working on better forgot password
+   - Zeeshan: PR for better sign up tommorow
+   - Asad: Added exclusion line story
+   - Santhosh: Make PR for upload profile picture tomorrow or today.
+   - Elias: Starting email list feature
+
 # 2021-04-28
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
