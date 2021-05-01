@@ -1,3 +1,22 @@
+# 2021-04-30
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+   - Added new issues to work on in this sprint
+- Work Completed:
+   - Santhosh: approved PR#259, finished upload profile image feature and created PR#257
+   - Nam: finished and created PR #259 for deregister for event feature
+   - Zeeshan: worked on better sign up 
+   - Elias: worked on getting emails from events page, approved PR#257
+- Todo:
+   - Asad: will work on mentor-mentee pairing view
+   - Santhosh: will work on 
+   - Nam: working on better reset password feature
+   - Zeeshan: finish unit tests, implement function to create event invitation, create issues for update profile
+   - Elias: will finish working on getting emails from events page and create PR for that
+- When is our next meeting?
+    - 2021-05-01
+
 # 2021-04-29
 ## Participation by: Elias, Nam, Santosh, Zeeshan, Asad
 - Agenda:
