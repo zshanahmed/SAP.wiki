@@ -10,12 +10,19 @@ The main impact would be framing the things I learned in SELT in a python-specif
 
 ## What parts of this resource did you read/watch/listen to.  Which parts did you skip.
 
+I skimmed through most of the first 5 chapters.
+
 ## The biggest problem in the Resource is...
+
+A lot of it was project based, and not applicable to our project as it would have taken way too long to start a project on the side and type what was in the book. We also used a different testing framework then what was used in the book.
 
 ## After studying this resource, the most important things I learned was:
 
+Obey the testing goat! -- TDD & BDD is a tried and true method and works excellently for python django.
+
 ## Tell whether you liked or didn't like this resource. Give three reasons for your opinion.
 
+I really liked the way it was written. I think it is a great resource for those who are looking for getting into web development. My first reason for the recommendation would be that is has very heavy emphasis on TDD/BDD. This would help you hit the ground running and start developing the right way. Another reason would be that it is well written and enjoyable to read. Harry Percival is an extremely funny guy and very 'with the times,' when it comes to his humor. 3rd is that it makes TDD/BDD with django easy. I would describe this book like a TDD/BDD for dummies. There are helpful figures to help you get oriented, icons with captions to emphasize common problems, and plenty of hands on examples. Overall I don't find it very hard to recommend this book at all.
 ***
 
 # Santhosh Raj Murugesan
