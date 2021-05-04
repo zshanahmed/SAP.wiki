@@ -1,3 +1,24 @@
+# 2021-05-04
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+   - Work on final presentation
+- Work Completed:
+   - Asad: finished and created PR for issue 249 view mentor mentee
+   - Santhosh: worked on delete image
+   - Nam: reviewed PR #266, #267
+   - Zeeshan: finished and created PR for issue 248 better sign up zee
+   - Elias: fixed bug on sandbox that prevented notification from appearing, finished and created PR for 264 better dashboard table
+- Todo:
+   - Asad: will work on exclude lines from tests issue #251
+   - Santhosh: will work on issues 261, 262
+   - Nam: working on better reset password feature
+   - Zeeshan: will work on book report
+   - Elias: work on mentor-mentee pairing and mentor match feature
+- When is our next meeting?
+    - 2021-05-05
+
+
 # 2021-04-30
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
