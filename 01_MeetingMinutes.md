@@ -1,3 +1,21 @@
+# 2021-05-05
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+   - Work on final presentation
+   - Discuss
+- Work Completed:
+   - Met with Prof. Johnson to discuss about guidelines for final presentation
+   - Discussed how to approach the presentation, assigned roles to each presentation's bullet points
+- Todo:
+   - Asad: will prepare video for dashboard feature, will prepare slide for assessment of process strengths and weaknesses
+   - Santhosh: will prepare video for announcement feature and slide for technology used
+   - Nam: will prepare slide for sprint overview, zenhub, velocity and make video for email functionality
+   - Zeeshan: will prepare video for calendar feature
+   - Elias: will prepare video for analytics feature, will make demo video and motivation story
+- When is our next meeting?
+    - 2021-05-06
+
 # 2021-05-04
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
