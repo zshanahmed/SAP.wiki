@@ -1,9 +1,27 @@
+# 2021-05-06
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+- Work Completed:
+   - Santhosh: finished and created PR #269 for delete image on Azure
+   - Asad: worked on excluding lines for unit tests
+   - Nam: finished and created PR #272 for User Feedback feature, updated new SendGrid API key to production server
+   - Zeeshan: talked with Elias about setting up a new account for SendGrid
+   - Elias: met with Laura and set up a new SendGrid API account, worked on mentor-mentee pairing, met with Nam to discuss SendGrid set-up
+- Todo:
+   - Asad: will finish and create PR for excluding lines for unit tests
+   - Santhosh: will fill out the evaluation form and review PR #272
+   - Nam: work on User Manual and book report
+   - Zeeshan: will finish the book report
+   - Elias: will finish mentor-mentee pairing feature and corresponding tests
+- When is our next meeting?
+    - 2021-05-07
+
 # 2021-05-05
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
    - Discuss team progress
    - Work on final presentation
-   - Discuss
 - Work Completed:
    - Met with Prof. Johnson to discuss about guidelines for final presentation
    - Discussed how to approach the presentation, assigned roles to each presentation's bullet points
