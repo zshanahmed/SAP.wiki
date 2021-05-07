@@ -117,15 +117,15 @@ I read two books that teach basics of Django by providing easy to follow tutoria
 - Agile Development Using Ruby on Rails – Advanced
 
 ## What is the ISBN, URL, or other resource descriptors for the resource you reviewed?
-* William S. Vincent, Django for Beginners - Build websites with Python & Django
+1. William S. Vincent, Django for Beginners - Build websites with Python & Django
 - Link: https://www.amazon.com/Django-Beginners-Build-websites-Python-ebook/dp/B079ZZLRRL 
 - ISBN-10 : 1735467200
 - ISBN-13 : 978-1735467207
-* William S. Vincent, Django for Professionals - Production websites with Python & Django
+2. William S. Vincent, Django for Professionals - Production websites with Python & Django
 - Link: https://www.amazon.com/Django-Professionals-Production-websites-Python/dp/1081582162 
 - ISBN-10 : 1081582162
 - ISBN-13 : 978-1081582166
-* Agile Development Using Ruby on Rails – Advanced
+3. Agile Development Using Ruby on Rails – Advanced
 - Link: https://learning.edx.org/course/course-v1:BerkeleyX+CS169.2x+3T2018/home 
 
 ## Describe the main focus of the resource you evaluated to improve the impactfulness of your project.
@@ -151,11 +151,11 @@ Most of the example projects are very simple in term of model associations, cont
 * How to create effective models using Django’s support for model associations.
 
 ## Tell whether you liked or didn't like this resource. Give three reasons for your opinion.
-* For “William S. Vincent, Django for Beginners - Build websites with Python & Django” and “William S. Vincent, Django for Professionals - Production websites with Python & Django”: I really like this resource because.
+1. For “William S. Vincent, Django for Beginners - Build websites with Python & Django” and “William S. Vincent, Django for Professionals - Production websites with Python & Django”: I really like this resource because.
 - There are various small examples and tutorials that are easy to implement and play with.
 - Each of the chapter is self-contained, i.e, I can jump to Chapter 5 of the second book to learn about user registration right away.
 - There are many simple explanations of Django features that are easier to understand than those of the official documentations.
-* For “Agile Development Using Ruby on Rails – Advanced”: I neither liked nor disliked this resource because:
+2. For “Agile Development Using Ruby on Rails – Advanced”: I neither liked nor disliked this resource because:
 - It is more on the theoretical side.
 - It does not use Python or Django to demonstrate concepts.
 - The speed of the lectures is very fast, especially during the section “Design Patterns for SaaS”.
