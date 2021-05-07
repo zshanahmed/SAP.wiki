@@ -63,9 +63,7 @@ This section describes the coding style to be used for our project.
 
 ## Response Time Guide
 
-For our response time guidelines, we will utilize the
 
-However, we acknowledge that currently our application is not the most efficient, ...
 
 ## Issue Creation
 Issues will be written in the [typical user story format](https://www.mountaingoatsoftware.com/agile/user-stories), which is 'As a [type of user], I want/would like [some kind of goal], so that [some reason]. This is mandated by the use of a GitHub issue template, with the addition of an 'additional information' category for either reference material or additional information that could not easily be captured into the user story itself.
@@ -112,9 +110,9 @@ At the end of the first week of a sprint, if our completed story points are ...
 In order to organize our stories and manage our progress, we use several different lanes within Zenhub.
 
 ### Icebox
-This lane contains ..
+This lane contains features that won't be implemented anytime soon (in the next 3 sprints)
 
-A task will move forward from the icebox once the team has decided that ...
+A task will move forward from the icebox once the team has decided that it is suitable to do in term of priority and cost.
 
 ### Backlog / To Do
 This lane contains all tasks for the stories that need to be done for the current sprint.
