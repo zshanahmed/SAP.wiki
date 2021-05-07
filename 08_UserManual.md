@@ -76,6 +76,14 @@ You can also accept/decline invitation to an event on Notification Center
 If you want to contact us, the developers, you can do so by using the ```Contact Us``` button on the left panel of the Dashboard. Feel free to tell us about your experience using the app, or to report any issues.
 
 ## Notification center
+### Admin's Notification Center
+You will receive notification each time 
+- A new user is registered
+- An ally signs up or deregister for an event
+### Ally's Notification Center
+You will receive notification each time 
+- A new announcement is made
+- You are invited to an event
 
 
 
