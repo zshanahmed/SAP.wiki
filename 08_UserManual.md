@@ -1,3 +1,5 @@
+This page contains detailed guides on how to use various features provided by Science Alliance Portal.
+
 ## Sign-up for an account
 If you want to register for a new account, follow these steps:
 1. Go to https://sep-iba-team1.azurewebsites.net/
@@ -16,7 +18,7 @@ Resetting a password that you forgot is easy:
 5. Create your new password that match criteria
 6. Log in with your new password!
 
-## User roles
+## User Roles
 There are two main user roles: admin and ally (non-admin).
 1. Admins have the most permissions within the app. Some exclusive actions an admin can do are:
 - Create a new event and send invitations
@@ -33,7 +35,7 @@ There are two main user roles: admin and ally (non-admin).
 ## Dashboard
 The Dashboard is the first page you will see after logging in. Depend on your role in IBA, i.e., an admin or an ally, the Dashboard's layout will display accordingly based on what you can do.
 
-## Ally profiles
+## Ally Profiles
 - To view a profile, click on the ```View``` button
 - You can sort the ally list based on column values such as Name, User Type, etc.
 - (Admin only) You can edit any ally's profile by clicking on the ```Edit``` button
@@ -68,14 +70,14 @@ You can also accept/decline invitation to an event on Notification Center
 
 - To view all announcements, you can click on the ```Announcements``` button on the left panel of the Dashboard
 
-## Upload and download database (admin-only)
+## Upload and Download database (admin-only)
 - As an admin, you can download the database of all allies by click the ```Download``` button on the Dashboard
 - You can also upload a local database to the app by clicking the ```Upload``` button and follow instructions. 
 
 ## Contact the developers
 If you want to contact us, the developers, you can do so by using the ```Contact Us``` button on the left panel of the Dashboard. Feel free to tell us about your experience using the app, or to report any issues.
 
-## Notification center
+## Notification Center
 ### Admin's Notification Center
 You will receive notification each time 
 - A new user is registered
