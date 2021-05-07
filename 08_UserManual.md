@@ -16,11 +16,25 @@ Resetting a password that you forgot is easy:
 5. Create your new password that match criteria
 6. Log in with your new password!
 
+## User roles
+There are two main user roles: admin and ally (non-admin).
+1. Admins have the most permissions within the app. Some exclusive actions an admin can do are:
+- Create a new event and send invitations
+- Edit an ally's profile
+- Delete an ally's profile
+- Make announcements to all the allies
+- Create a new admin
+- Download the database or upload a new one
+- Have access to Analytics page
+- Have full access to the Search feature on Dashboard
+
+2. Ally users (non-admin) don't have permission to perform above actions
+
 ## Dashboard
-The Dashboard is the first page you will see after logging in. Depend on your role in IBA, i.e., an admin or an ally, the Dash
+The Dashboard is the first page you will see after logging in. Depend on your role in IBA, i.e., an admin or an ally, the Dashboard's layout will display accordingly based on what you can do.
 
-## Calendar and Events
-
+### Calendar and Events
+- To view the calendar, click on ```Calendar``` on the left panel of the Dashboard. Here, you can see
 
 
 
