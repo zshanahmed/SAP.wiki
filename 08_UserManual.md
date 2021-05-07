@@ -46,20 +46,36 @@ If you want to change your password:
 2. On the top right corner, click on your profile picture
 3. Click ```Change Password``` and follow the instructions
 
-### Calendar and Events
+## Calendar and Events
 - To view the calendar, click on ```Calendar``` on the left panel of the Dashboard. Here, you can see various events that you are invited to if you are an ally, or all events if you are an admin
 ### Create new event (admin-only)
+1. On Dashboard, click on ```Create Event``` on the left panel
+2. Enter event details
+3. You can invite groups of allies to the event by checking the appropriate box for that ally group
+4. Click ```Create Event```
+### Sign-up for an event (ally-only)
+Only if you are invited to an event, that event will be visible on your Calendar.
+1. Open the Calendar
+2. Click on the event you plan to attend
+3. Click ```Yes, I'll attend``` to sign-up for the event or click ```I won't attend``` to undo the sign-up
+You can also accept/decline invitation to an event on Notification Center
 
+## Announcement 
+- As an admin, you can make an announcement to every member of the organization.
+1. On Dashboard, click on ```Make Announcement``` on the top panel
+2. Type the announcement detail
+3. Click ```Create Announcement``` to send the announcement to all users.
 
+- To view all announcements, you can click on the ```Announcements``` button on the left panel of the Dashboard
 
-
-
-## Make an announcement
-
-
-## Upload and download database
-
+## Upload and download database (admin-only)
+- As an admin, you can download the database of all allies by click the ```Download``` button on the Dashboard
+- You can also upload a local database to the app by clicking the ```Upload``` button and follow instructions. 
 
 ## Contact the developers
+If you want to contact us, the developers, you can do so by using the ```Contact Us``` button on the left panel of the Dashboard. Feel free to tell us about your experience using the app, or to report any issues.
+
+## Notification center
+
 
 
