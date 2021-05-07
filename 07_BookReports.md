@@ -106,20 +106,56 @@ I liked the book owing to the following reasons:
 - Book focuses on clearing out common misconceptions like classes in JS, Agile being famously used for every project etc.
 
 ***
-# First Name Last Name Team member 2
+# Nam Le
 
 ## What type of resource was evaluated?
+I read two books that teach basics of Django by providing easy to follow tutorials. Also, I attended an online course by EdX that taught various advanced topics of Agile Development and SaaS.
 
 ## What is the Title of the learning resource used?
+- William S. Vincent, “Django for Beginners - Build websites with Python & Django”
+- William S. Vincent, “Django for Professionals - Production websites with Python & Django”
+- Agile Development Using Ruby on Rails – Advanced
 
 ## What is the ISBN, URL, or other resource descriptors for the resource you reviewed?
+* William S. Vincent, Django for Beginners - Build websites with Python & Django
+- Link: https://www.amazon.com/Django-Beginners-Build-websites-Python-ebook/dp/B079ZZLRRL 
+- ISBN-10 : 1735467200
+- ISBN-13 : 978-1735467207
+* William S. Vincent, Django for Professionals - Production websites with Python & Django
+- Link: https://www.amazon.com/Django-Professionals-Production-websites-Python/dp/1081582162 
+- ISBN-10 : 1081582162
+- ISBN-13 : 978-1081582166
+* Agile Development Using Ruby on Rails – Advanced
+- Link: https://learning.edx.org/course/course-v1:BerkeleyX+CS169.2x+3T2018/home 
 
 ## Describe the main focus of the resource you evaluated to improve the impactfulness of your project.
+* For “William S. Vincent, Django for Beginners - Build websites with Python & Django”: The official Django documentation is not an easy source for beginners to get started with Django. This book facilitates this problem by providing various easy-to-follow projects that are small enough to learn Django fundamentals, for example, how to set up a Django app, how to define models, controllers, and views, and how to use Django conventions to speed up development.
+* For “William S. Vincent, Django for Professionals - Production websites with Python & Django”: mainly focuses on how to build a high-quality app using Django that is ready for production. Topics include how to set up databases on development and server side, how to use the default Django user model to create a custom user model, how to use Django’s conventions for password reset and password change.
+* For “Agile Development Using Ruby on Rails – Advanced”: focuses on advanced topics of agile development such as DRYing out MVC, model associations, RESTfulness of web apps, and project management.
 
 ## What parts of this resource did you read/watch/listen to.  Which parts did you skip.
+* For “William S. Vincent, Django for Beginners - Build websites with Python & Django”: I read all the chapters in the book, except for Chapter 10 (Bootstrap).
+* For “William S. Vincent, Django for Professionals - Production websites with Python & Django”: I skimmed though Chapter 1 to Chapter 11, while I skipped Chapter 12 to Chapter 18
+* For “Agile Development Using Ruby on Rails – Advanced”: I watched all lecture videos and skipped quizzes and homework.
 
 ## The biggest problem in the Resource is...
+* For “William S. Vincent, Django for Beginners - Build websites with Python & Django” and “William S. Vincent, Django for Professionals - Production websites with Python & Django”: 
+Most of the example projects are very simple in term of model associations, controller actions and front-end design. 
+* For “Agile Development Using Ruby on Rails – Advanced”: the section “Design Patterns for SaaS (Week 4)” is very abstract in term of how to apply those best practices in real-life projects. Also, the course uses Ruby and Rails as the main programming language and web development framework, not Python and Django, which creates a gap in learning experience.
 
 ## After studying this resource, the most important things I learned was:
+* Django provides a robust and secure way for user authentication, for example, a token generator for resetting password that will expired after a defined amount of time.
+* It’s very useful to use Django forms, which streamline front-end’s handling of databases.
+* How to handle migration files properly after changing or updating models, especially, do not delete old migrations.
+* How to use service such as SendGrid to send email on behalf of a verified sender or domain.
+* How to create effective models using Django’s support for model associations.
 
 ## Tell whether you liked or didn't like this resource. Give three reasons for your opinion.
+* For “William S. Vincent, Django for Beginners - Build websites with Python & Django” and “William S. Vincent, Django for Professionals - Production websites with Python & Django”: I really like this resource because.
+- There are various small examples and tutorials that are easy to implement and play with.
+- Each of the chapter is self-contained, i.e, I can jump to Chapter 5 of the second book to learn about user registration right away.
+- There are many simple explanations of Django features that are easier to understand than those of the official documentations.
+* For “Agile Development Using Ruby on Rails – Advanced”: I neither liked nor disliked this resource because:
+- It is more on the theoretical side.
+- It does not use Python or Django to demonstrate concepts.
+- The speed of the lectures is very fast, especially during the section “Design Patterns for SaaS”.
