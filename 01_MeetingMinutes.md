@@ -1,3 +1,18 @@
+# 2021-05-07
+## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
+- Agenda:
+   - Discuss team progress
+- Work Completed:
+   - All: review PR 274, merged sandbox to master and finalized master
+- Todo:
+   - Asad: will prepare video for dashboard feature, will prepare slide for assessment of process strengths and weaknesses
+   - Santhosh: will prepare video for announcement feature and slide for technology used
+   - Nam: will prepare slide for sprint overview, zenhub, velocity and make video for email functionality
+   - Zeeshan: will prepare video for calendar feature
+   - Elias: will prepare video for analytics feature, will make demo video and motivation story
+- When is our next meeting?
+    - 2021-05-08
+
 # 2021-05-06
 ## Participation by: Elias, Nam, Santhosh, Zeeshan, Asad
 - Agenda:
