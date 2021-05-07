@@ -8,15 +8,21 @@ If you want to register for a new account, follow these steps:
 6. Log in with your new credentials.
 
 ## Forgot your password? Reset it!
+Resetting a password that you forgot is easy:
+1. On the log-in page, click ```Forgot Password?```
+2. Enter your registered email address
+3. Click ```Send me instructions!```
+4. Check your inbox and click on the reset link provided. This link will be expired within 3 days.
+5. Create your new password that match criteria
+6. Log in with your new password!
 
-
-## Log-in 
-
+## Dashboard
+The Dashboard is the first page you will see after logging in. Depend on your role in IBA, i.e., an admin or an ally, the Dash
 
 ## Calendar and Events
 
 
-## Dashboard
+
 
 
 ## Make an announcement
