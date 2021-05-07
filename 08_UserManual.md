@@ -33,8 +33,23 @@ There are two main user roles: admin and ally (non-admin).
 ## Dashboard
 The Dashboard is the first page you will see after logging in. Depend on your role in IBA, i.e., an admin or an ally, the Dashboard's layout will display accordingly based on what you can do.
 
+## Ally profiles
+- To view a profile, click on the ```View``` button
+- You can sort the ally list based on column values such as Name, User Type, etc.
+- (Admin only) You can edit any ally's profile by clicking on the ```Edit``` button
+- (Admin only) You can delete any ally's profile by clicking on the ```Delete``` button
+- You can edit your own profile, but you won't be able to change your registered email address. Please contact the admin for that request.
+
+## Change your password
+If you want to change your password:
+1. Log in to your account
+2. On the top right corner, click on your profile picture
+3. Click ```Change Password``` and follow the instructions
+
 ### Calendar and Events
-- To view the calendar, click on ```Calendar``` on the left panel of the Dashboard. Here, you can see
+- To view the calendar, click on ```Calendar``` on the left panel of the Dashboard. Here, you can see various events that you are invited to if you are an ally, or all events if you are an admin
+### Create new event (admin-only)
+
 
 
 
