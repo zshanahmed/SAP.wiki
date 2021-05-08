@@ -159,3 +159,43 @@ Most of the example projects are very simple in term of model associations, cont
 - It is more on the theoretical side.
 - It does not use Python or Django to demonstrate concepts.
 - The speed of the lectures is very fast, especially during the section “Design Patterns for SaaS”.
+
+***
+# Zeeshan Ahmed
+
+## What type of resource was evaluated?
+LinkedIn Learning course to learn about Javascript and how it can be used to improve UX
+
+## What is the Title of the learning resource used?
+- Javascript for Web Designers
+
+## What is the ISBN, URL, or other resource descriptors for the resource you reviewed?
+- https://www.linkedin.com/learning/javascript-for-web-designers-3
+
+## Describe the main focus of the resource you evaluated to improve the impactfulness of your project.
+- The main focus of the course is to learn about the importance how javascript and how using even lightweight Vanilla JS improves User Experience drastically
+- Along-with pointing out advantages the course also highlights the pros and cons of Javascript frameworks and how in such cases Vanilla JS improves the performance of site as well as the User Experience
+- The course also highlights the importance of sanitization of user input and how it can be achieved using simple JS methods
+- Considering the above mentioned points, this course really helped me in implementing the calendar feature on SAP. In the course they talked about using date-time formatting and how libraries like Moment.js and date-time help in such tasks. Since we are using date-time in a major manner on calendar, this course helped me in showing how date-time formatting works.
+- Using the knowledge of this course I could understand how to dynamically update url of Edit Event/Delete Event button using object attributes and deleting correct entities from the database
+
+## What parts of this resource did you read/watch/listen to.  Which parts did you skip.
+- I skipped the part where they have discussed embedding Map into the webpage and manipulating different behaviors on that
+- I also skipped the discussion of the third-party API mentioned as ziptastic and it wasn't related to our project
+
+## The biggest problem in the Resource is...
+- The course shifted from webpage of one website to other website to discuss different concepts, thus the DOM with which the JS was working on changed causing confusion
+
+## After studying this resource, the most important things I learned was:
+- Javascript is really important factor of a webapp and how it improves UX drastically
+- I understood how to use DOM manipulation to update attributes of different elements
+- How different lightweight third-party JS libraries like [date-time](https://github.com/knowledgecode/date-and-time#formatdateObj-formatString-utc) greatly helps in formatting date & time. [Momentjs](https://momentjs.com/) can also be used for formatting in complex websites
+- I also learnt how timeouts and intervals work, and how such can be used in a webpage to periodically update different elements on the DOM
+- I also learnt the importance of sanitizing inputs and how it simplifies processing, after sanitization
+- Form validations are really important for a webapp. I learnt how form validations can be done on the front-end, which is faster and more efficient than doing it on the back-end
+
+## Tell whether you liked or didn't like this resource. Give three reasons for your opinion.
+- This course was really elaborate and touched most of the important points on the way progressively 
+- Presentation of course-content was on-point and actually applying those concepts on a webpage using developer tools helped understanding how different elements on the DOM work. Also how value of these elements can be updated and retrieved
+- The course also highlighted different use cases and how in such case JS can be adverse
+- The course was also divided in different chapters each including state of code for a given lecture and a WIP folder which was really nice to follow upon
