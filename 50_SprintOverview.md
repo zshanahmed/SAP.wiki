@@ -8,12 +8,10 @@ Functional Testing Goat: Santhosh
 UI Lead: Zeeshan
 
 ## Team Capacity
-We believe our team's capacity for Sprint 4 is 69 Story Points
+We believe our team's capacity for Sprint 6 is 72 Story Points
 
 ## Resources Needed
-- AWS s3/ Azure blob
-- Background service to send email- celery, rabbitmq (kafka)
-- linters
+- Azure blob
 
 ## Burndown Chart
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/master/documentation/images/Burndown_Sprint5.png?token=AQXGL4HBER7PMVTXEPLE6YDARSKOY)
