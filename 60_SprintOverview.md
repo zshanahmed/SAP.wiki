@@ -1,5 +1,5 @@
 # Sprint 6 Overview
-In this sprint, we will be focusing on documenting and knowledge transfer to the client. We will also work on Mentor/mentee matching, upload/delete profile pic, user feedback features and try and get our code coverage up 
+In this sprint, we will be focusing on documenting and knowledge transfer to the client. We will also work on mentor/mentee matching, upload/delete profile pic, user feedback features and try and get our code coverage up 
 
 Product Owner: Elias Shaeffer
 Scrum Master: Asad
