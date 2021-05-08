@@ -189,7 +189,7 @@ LinkedIn Learning course to learn about Javascript and how it can be used to imp
 ## After studying this resource, the most important things I learned was:
 - Javascript is really important factor of a webapp and how it improves UX drastically
 - I understood how to use DOM manipulation to update attributes of different elements
-- How different lightweight third-party JS libraries like [date-time](https://github.com/knowledgecode/date-and-time#formatdateObj-formatString-utc) greatly helps in formatting date & time. [Momentjs](https://momentjs.com/) can also be used for formatting in complex websites
+- How different lightweight third-party JS libraries like [date-time](https://github.com/knowledgecode/date-and-time) greatly helps in formatting date & time. [Momentjs](https://momentjs.com/) can also be used for formatting in complex websites
 - I also learnt how timeouts and intervals work, and how such can be used in a webpage to periodically update different elements on the DOM
 - I also learnt the importance of sanitizing inputs and how it simplifies processing, after sanitization
 - Form validations are really important for a webapp. I learnt how form validations can be done on the front-end, which is faster and more efficient than doing it on the back-end
