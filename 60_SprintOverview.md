@@ -20,7 +20,7 @@ We planned the stories that we will get through this sprint accurately and got e
 
 ## Code Coverage
 ![](https://sepibafiles.blob.core.windows.net/sepibacontainer/code_coverage.png)
-Our code coverage is better than what we had at the beginning of our sprint. This is because we have excluded the certain lines that needed to be excluded (the except blocks)
+Our code coverage is better than what we had at the beginning of this sprint. This is because we have excluded the certain lines that needed to be excluded (the except blocks)
 
 ## Sprints Velocity
 ![](https://sepibafiles.blob.core.windows.net/sepibacontainer/sprint_velocity.png)
