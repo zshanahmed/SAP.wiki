@@ -14,8 +14,8 @@ We believe our team's capacity for Sprint 6 is 72 Story Points
 - Azure blob
 - Pragma for test exclusion
 
-## Burndown Chart (NEED TO INCLUDE THIS BY EOD ONCE ITS UPDATED on ZENHUB)
-![]()
+## Burndown Chart
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/feature_screenshots/documentation/images/Burndown_Final_Sprint.png?token=AQXGL4AJHRZ4YNWLMAVRHGDAT5JSW)
 We planned the stories that we will get through this sprint accurately and got everything done.
 
 ## Code Coverage
