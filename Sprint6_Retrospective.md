@@ -3,19 +3,19 @@
 - Elias: 
 - Nam: 
 - Santhosh: 
-- Asad: 
+- Asad: All the story points were completed successfully
 - Zeeshan: 
 
 # What did not work in this sprint
 - Elias: 
 - Nam: 
 - Santhosh: 
-- Asad: 
+- Asad: Sprint planning was done considering a 1-week sprint so we had to adjust the stories mid-sprint.
 - Zeeshan: 
 
 # What we will start doing
 - Elias: 
 - Nam: 
 - Santhosh: 
-- Asad: 
+- Asad: N/A
 - Zeeshan: 
