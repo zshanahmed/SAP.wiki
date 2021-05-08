@@ -2,10 +2,10 @@
 In this sprint, we will be focusing on documenting and knowledge transfer to the client. We will also work on mentor/mentee matching, upload/delete profile pic, user feedback features and try and get our code coverage up 
 
 Product Owner: Elias Shaeffer
-Scrum Master: Asad
-Scribe: Nam
-Functional Testing Goat: Santhosh
-UI Lead: Zeeshan
+- Scrum Master: Asad
+- Scribe: Nam
+- Functional Testing Goat: Santhosh
+- UI Lead: Zeeshan
 
 ## Team Capacity
 We believe our team's capacity for Sprint 6 is 72 Story Points
