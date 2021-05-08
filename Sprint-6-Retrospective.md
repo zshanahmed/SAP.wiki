@@ -1,4 +1,4 @@
-## Sprint 5 Retrospective
+## Sprint 6 Retrospective
 # What worked in this sprint
 - Elias: 
 - Nam: 
