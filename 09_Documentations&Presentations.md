@@ -8,7 +8,7 @@ All meeting notes with customer https://github.com/UIOWAjohnsonhj/001_SEP2021/tr
 - Product advertisement:
 https://www.youtube.com/watch?v=DJqHLvjOmf4
 
-- Product demo:
-![](https://www.youtube.com/watch?v=KqDAinKGIHs&ab_channel=EliasShaeffer)
+Product demo:
+https://www.youtube.com/watch?v=KqDAinKGIHs&ab_channel=EliasShaeffer
 ## Miscellaneous Notes
 https://github.com/UIOWAjohnsonhj/001_SEP2021/tree/000_documentations/documentation/miscellaneous
