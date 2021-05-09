@@ -16,6 +16,6 @@
 # What we will start doing
 - Elias: 
 - Nam: finalize the presentation and demo in an effective way that shows off our achievements so far
-- Santhosh: Show our product the best possible way we can
+- Santhosh: N/A
 - Asad: N/A
 - Zeeshan: 
