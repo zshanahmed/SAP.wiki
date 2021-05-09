@@ -1,4 +1,4 @@
-The following files are excluded from our test coverage report
+### The following files are excluded from our test coverage report
 
 - urls.py -> Django generated file that maps a url with a view function. Since this comes with the Framework itself, we decided not to test it and therefore excluded it from testing and coverage report
 
@@ -11,3 +11,6 @@ The following files are excluded from our test coverage report
 - apps.py -> It contains Django generated code whenever you create a new app in your Django application. Excluded from coverage report as they are Django generated and we don't have to test it
 
 - settings.py and production.py -> We explicitly don't want to test this because testing this would require assertions to some secret keys. And since these are confidential variables stored as environment variables in Azure, we have excluded this file from testing and coverage report
+
+### Lines excluded from tests:
+Most of the exception blocks are excluded from unit tests
