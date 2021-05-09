@@ -87,5 +87,8 @@ You will receive notification each time
 - A new announcement is made
 - You are invited to an event
 
+## Mentor-mentee pairing
+Any ally can ask to be mentored by an available mentor.
+
 
 
