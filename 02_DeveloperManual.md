@@ -22,20 +22,10 @@ The second digit represents a subdocument for that sprint (i.e. like a subsectio
 
 ZenHub is a free for public use service integrated directly into GitHub. By simply extending from GitHub, this service has up-to-date and accurate information to use in our burndown charts, velocity tracking, and release reports. It also helps us organize our tasks and project by being able to break down more complex tasks into epics and by establishing dependencies and roadblocks. Our scrum meetings are also heightened by being able to use the ZenHub lanes to track the status of our tasks.
 
-### CodeCov
-> [CodeCov Reports Master Page](https://codecov.io/gh/dummyorg/dummyproj)
+### Microsoft Azure
+> [Microsoft Azure](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Deploy-Django-app-on-Azure-and-connect-with-Postgres-from-terminal-(useful-when-site-or-db-crashes-and-is-irreversible))
 
-CodeCov is a free for public use hosted service that promotes proper code coverage throughout a project. It receives code coverage reports from each Travis CI build to the project and stores the data and visual representations of the data throughout time. It also will update the build to fail if less than our required coverage is met, ensuring that our testing requirements are met without developers having to run and update the coverage folders to check.
-
-### Sentry
-> [Sentry](https://github.com/getsentry/sentry-python/tree/master/examples/tracing)
-
-Sentry's SDK hooks into your runtime environment and automatically reports errors, exceptions, and rejections. The most common form of capturing is to capture errors. What can be captured as an error varies by platform. In general, if you have something that looks like an exception, it can be captured. For some SDKs, you can also omit the argument to capture_exception and Sentry will attempt to capture the current exception. It is also useful for manual reporting of errors or messages to Sentry.
-
-### Travis CI
-> [Travis CI Master Page](https://travis-ci.org/dummyorg/dummyproj)
-
-Travis CI is a free for public use hosted continuous integration service used to build and test projects hosted at GitHub. It automatically detects when pull requests are made in our repository and then build and tests the project's frontend and backend on that branch. If the build or tests fail, it prohibits the merge from being made, which allows for developers to have instant feedback about the integrity of their pull request while protecting master from breaking code. On successes, it updates the code coverage on CodeCov automatically, allowing for, again, instant and easy tracking of the code coverage throughout the project.
+Microsoft Azure is one of the most reliable cloud computing services available. With an extensive marketplace containing numerous add-on, hosting a web-app on Azure easies integrating various features to the web-app. We are using Postgres as the production database connected to our app hosted on Microsoft Azure. As, it is widely used all over the world the documentation available for Azure is quite elaborate. Azure also allows to add security features like adding a firewall to database to allow just only our app with the database. Moreover, scaling up and changing server configuration as needed is also smooth in Azure. 
 
 ## Contacts and Roles
 
@@ -183,8 +173,8 @@ To install a local copy of the repository and ensure you can get the latest upda
 
 ```bash
 # copy repository using git clone
-git clone https://github.com/dummyorg/dummyproj.git
-cd dummyproj
+git clone https://github.com/UIOWAjohnsonhj/001_SEP2021.git
+cd 001_SEP2021
 
 ```
 
