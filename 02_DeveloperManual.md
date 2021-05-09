@@ -25,7 +25,7 @@ ZenHub is a free for public use service integrated directly into GitHub. By simp
 ### Microsoft Azure
 > [Microsoft Azure](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Deploy-Django-app-on-Azure-and-connect-with-Postgres-from-terminal-(useful-when-site-or-db-crashes-and-is-irreversible))
 
-Microsoft Azure is one of the most reliable cloud computing services available. With an extensive marketplace containing numerous add-on, hosting a web-app on Azure easies integrating various features to the web-app. We are using Postgres as the production database connected to our app hosted on Microsoft Azure. As, it is widely used all over the world the documentation available for Azure is quite elaborate. Azure also allows to add security features like adding a firewall to database to allow just only our app with the database. Moreover, scaling up and changing server configuration as needed is also smooth in Azure. 
+Microsoft Azure is one of the most reliable cloud computing services available. With an extensive marketplace containing numerous add-on, hosting a web-app on Azure easies integrating various features. We are using Postgres as the production database connected to our app hosted on Microsoft Azure. As, it is widely used all over the world the documentation available for Azure is quite elaborate. Azure also allows to add security features like adding a firewall to database allowing just only our app with the database. Moreover, scaling up and changing server configuration as needed is also smooth in Azure. 
 
 ## Contacts and Roles
 
