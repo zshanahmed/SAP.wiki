@@ -9,7 +9,6 @@ All meeting notes with customer https://github.com/UIOWAjohnsonhj/001_SEP2021/tr
 https://www.youtube.com/watch?v=DJqHLvjOmf4
 
 - Product demo:
-https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/000_documentations/documentation/presentations/Meeting%20in%20001Group-20210509_183425-Meeting%20Recording.mp4
-
+![](https://www.youtube.com/watch?v=KqDAinKGIHs&ab_channel=EliasShaeffer)
 ## Miscellaneous Notes
 https://github.com/UIOWAjohnsonhj/001_SEP2021/tree/000_documentations/documentation/miscellaneous
