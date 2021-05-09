@@ -37,7 +37,10 @@ Included a button for an ally to delete their profile pci
 
 ### Mentor/Mentee matching
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/feature_screenshots/documentation/images/Mentor_Reqest.png?token=AQXGL4HLWKH4WHMYLSAJLF3AT5KD4)
+
 ### User Feedback form
+![](https://sepibafiles.blob.core.windows.net/sepibacontainer/user_feedback_email.png)
+![](https://sepibafiles.blob.core.windows.net/sepibacontainer/user_feedback.png)
 
 ## Meeting Minutes
 - [4/24/21-5/7/21](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
