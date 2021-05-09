@@ -94,16 +94,16 @@ All issues need to have one label from the T[1-3]-* label set, and one label fro
 |C4-Administrivia              | #dddddd           | This label is to identify a task as non-coding related, but still required for the overall management of the project as a whole |
 
 ## Issue Completion
-When a developer says they have finished their feature, they will ...
+When a developer says they have finished their feature, they will need to create a PR and request reviews from at least 2 developers. Once the PR is merged, they can proceed to close the issue
 
 ## Acceptance Testing Feedback Conflict Resolution
 During acceptance testing ...
 
 ## Point Assignment and Team Capacity
-We used a simplified initial capacity generation ...
+We assigned user stories point evenly between developers and based on their capacity/ competence.
 
 ## Procedure for Incomplete Tasks
-At the end of the first week of a sprint, if our completed story points are ...
+At the end of a sprint, any unfinished user stories and issues will be automatically moved to the next sprint.
 
 ## ZenHub Lanes 
 
@@ -190,12 +190,12 @@ cd dummyproj
 
 ### Getting Started (End users)
 
-This project is created using ..
+Please refer to User Manual https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/08_UserManual
 
 
 ### Getting Started (Developers)
 
-This project is created using a variety of frameworks and tools as ...
+Please refer to various Wiki pages.
 
 ### Front End Installation / Execution
 
@@ -215,7 +215,6 @@ This project is created using a variety of frameworks and tools as ...
 
 ```
 
-To then run this application, either ...
 
 ### Back End Installation / Execution
 
