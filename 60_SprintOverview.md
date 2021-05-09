@@ -29,11 +29,9 @@ Our sprint velocity was on track to exceed last time, but there was really too m
 ## Features/ Enhancements implemented
 ### Code coverage improvement
 ![](https://sepibafiles.blob.core.windows.net/sepibacontainer/code_coverage.png)
-We increased our code coverage to 95%
 
 ### Upload/Delete profile pic
 ![](https://sepibafiles.blob.core.windows.net/sepibacontainer/sprint_6_delete_profile_feature.png)
-Included a button for an ally to delete their profile pci
 
 ### Mentor/Mentee matching
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/001_SEP2021/feature_screenshots/documentation/images/Mentor_Reqest.png?token=AQXGL4HLWKH4WHMYLSAJLF3AT5KD4)
