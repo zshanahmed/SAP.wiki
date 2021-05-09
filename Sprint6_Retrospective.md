@@ -4,7 +4,7 @@
 - Nam: Burndown chart looks good, reasonable progress throughout the sprint, most important aspects of the app completed
 - Santhosh: Burndown chart looks great. Completed lots of features this sprint because we were much familiar with code base
 - Asad: All the story points were completed successfully
-- Zeeshan: We did a good job finishes all of the stories on time. We also did solid pair programming in bug-fixing
+- Zeeshan: We did a good job finishing all of the stories on time. We also did solid pair programming in bug-fixing
 
 # What did not work in this sprint
 - Elias: Had to adjust stories mid sprint.
