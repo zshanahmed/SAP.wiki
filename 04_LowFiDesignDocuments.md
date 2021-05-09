@@ -1,4 +1,4 @@
-# General Pages
+# LoFi diagrams
 All LoFi diagrams are located here https://github.com/UIOWAjohnsonhj/001_SEP2021/tree/000_documentations/documentation/LoFI%20diagrams
 
 
