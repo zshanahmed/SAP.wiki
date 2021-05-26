@@ -23,7 +23,7 @@ The second digit represents a subdocument for that sprint (i.e. like a subsectio
 ZenHub is a free for public use service integrated directly into GitHub. By simply extending from GitHub, this service has up-to-date and accurate information to use in our burndown charts, velocity tracking, and release reports. It also helps us organize our tasks and project by being able to break down more complex tasks into epics and by establishing dependencies and roadblocks. Our scrum meetings are also heightened by being able to use the ZenHub lanes to track the status of our tasks.
 
 ### Microsoft Azure
-> [Microsoft Azure](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Deploy-Django-app-on-Azure-and-connect-with-Postgres-from-terminal-(useful-when-site-or-db-crashes-and-is-irreversible))
+> [Microsoft Azure](https://github.com/zshanahmed/SAP/wiki/Deploy-Django-app-on-Azure-and-connect-with-Postgres-from-terminal-(useful-when-site-or-db-crashes-and-is-irreversible))
 
 Microsoft Azure is one of the most reliable cloud computing services available. With an extensive marketplace containing numerous add-on, hosting a web-app on Azure easies integrating various features. We are using Postgres as the production database connected to our app hosted on Microsoft Azure. As, it is widely used all over the world the documentation available for Azure is quite elaborate. Azure also allows to add security features like adding a firewall to database allowing just only our app with the database. Moreover, scaling up and changing server configuration as needed is also smooth in Azure. 
 
@@ -173,14 +173,14 @@ To install a local copy of the repository and ensure you can get the latest upda
 
 ```bash
 # copy repository using git clone
-git clone https://github.com/UIOWAjohnsonhj/001_SEP2021.git
-cd 001_SEP2021
+git clone https://github.com/zshanahmed/SAP.git
+cd SAP
 
 ```
 
 ### Getting Started (End users)
 
-Please refer to User Manual https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/08_UserManual
+Please refer to User Manual https://github.com/zshanahmed/SAP/wiki/08_UserManual
 
 
 ### Getting Started (Developers)
