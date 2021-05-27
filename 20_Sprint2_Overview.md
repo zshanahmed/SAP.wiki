@@ -19,10 +19,10 @@ We believe our team's capacity for Sprint 2 is 44
 - Jenkins for CI/CD
 
 ## Burndown Chart
-![](https://github.com/UIOWAjohnsonhj/001_SEP2021/blob/master/documentation/images/Sprint2_Burndown.png)
+![](https://github.com/zshanahmed/SAP/blob/master/documentation/images/Sprint2_Burndown.png)
 
 ## Meeting Minutes
 
-[2021-03-1 Sprint 2 Kickoff Meeting](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/01_MeetingMinutes)
+[2021-03-1 Sprint 2 Kickoff Meeting](https://github.com/zshanahmed/SAP/wiki/01_MeetingMinutes)
 
-[2021-03-13 Sprint Retrospective](https://github.com/UIOWAjohnsonhj/001_SEP2021/wiki/Sprint2_Retrospective)
+[2021-03-13 Sprint Retrospective](https://github.com/zshanahmed/SAP/wiki/Sprint2_Retrospective)
